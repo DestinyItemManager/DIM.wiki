@@ -36,4 +36,4 @@ DIM is managed by a team of individuals from the Destiny community.
 ## Developer Setup
 
 * [Contribution Guide](https://github.com/DestinyItemManager/DIM/blob/master/docs/CONTRIBUTING.md)
-* [Modifying DIM](https://github.com/DestinyItemManager/DIM#developer-quick-start
+* [Modifying DIM](https://github.com/DestinyItemManager/DIM#developer-quick-start)
