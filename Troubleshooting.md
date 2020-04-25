@@ -23,6 +23,9 @@ If DIM doesn't work after you try all 4 'fixes', create an issue. Please include
   * Right click on `Destiny Item Manager`
   * Click on `Create Shortcuts...`
 
+## The background for one of my characters is red, did I do something wrong?
+* Nothing's wrong; it's the emblem that you have equipped. They come with a background color that we use to add a little flair to separating the character columns. If it bothers you, pick another emblem. Most are very subtle.
+
 ## Do some vendors seem to be missing?
 * Some vendors (Petra Venj, Spider, others) are linked to your currently-selected character's overall story progression, and some may not be available depending on where your character is in game.
 
