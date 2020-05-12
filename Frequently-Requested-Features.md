@@ -2,7 +2,7 @@ Many of the things we plan on doing in DIM are already listed in our [issues pag
 
 # Add more tag values
 
-Folks often ask for more tag values (for example, "PvP" and "PvE"). We've chosen the tag values we support based on a workflow of organizing your gear and identifying what to keep and what to get rid of, not what each item is best at. Adding many more tags will make tagging unwieldy and mixes purposes - we'd need to support multiple tags per item to express things like "this is PvP but also junk". Instead, use notes or loadouts (with is:inloadout search) to record this kind of information.
+Folks often ask for more tag values (for example, "PvP" and "PvE"). We've chosen the tag values we support based on a workflow of organizing your gear and identifying what to keep and what to get rid of, not what each item is best at. Adding many more tags will make tagging unwieldy and mixes purposes - we'd need to support multiple tags per item to express things like "this is PvP but also junk". Instead, use notes (with `notes:` search) or loadouts (with `is:inloadout` search) to record this kind of information.
 
 # Custom groupings within the vault
 
