@@ -1,1 +1,0 @@
-See our [Translation Guide](https://github.com/DestinyItemManager/DIM/blob/dev/TRANSLATIONS.md) for info on how to contribute to translating DIM!
