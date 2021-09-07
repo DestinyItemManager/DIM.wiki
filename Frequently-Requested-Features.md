@@ -8,6 +8,10 @@ Folks often ask for more tag values (for example, "PvP" and "PvE"). We've chosen
 
 We've seen a lot of proposals for ways of subdividing the vault, often manually, into smaller groupings. These are always awkward. We won't be adding anything that relies on extensive manual effort to organize these things. Instead, use our sorting options along with tags to impose order on your vault.
 
+# Separate weapon types when sorting by type
+
+Similar to the previous proposal, we hear a lot of people asking for separators between weapon types in the same way we separate armor by class. We've tried this and it takes up a lot of space and looks awful! We won't be adding this. 
+
 # Disable "smart moves"
 
 A key feature of DIM is that it will make sure that any item move succeeds, unless it cannot (because you're completely out of space). If you ask to move an item to a character that is full, DIM will move one of those items to the vault to make space. This is essential for making things like loadouts work - there are so many items to be moved that we invariably end up having to shuffle items around. Some people don't like that we move items for them, and ask for an option to disable this behavior. We won't add that option. If you don't want things to get moved automatically, make sure there's space ahead of time.
