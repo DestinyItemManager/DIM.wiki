@@ -2,7 +2,7 @@
 
 <a href="http://destinyitemmanager.com"><img src="https://app.destinyitemmanager.com/favicon-96x96.png" align="left" hspace="10" vspace="6"></a>
 
-**DIM** is a community-developed item manager for [Bungie's](http://www.bungie.net) [Destiny and Destiny 2](http://www.destinythegame.com) video games. DIM can move items directly between characters and the vault. DIM maximizes the player's time in Destiny with an efficient, modern UX, and features that provide unique capabilities that combine to give players a greater degree lethality and more opportunity to earn new loot. DIM works on [[Desktop and Mobile Apps|phones, tablets, and desktop]].
+**DIM** is a community-developed item manager for [Bungie's](http://www.bungie.net) [Destiny and Destiny 2](http://www.destinythegame.com) video games. DIM can move items directly between characters and the vault. DIM maximizes the player's time in Destiny with an efficient, modern UX, and features that provide unique capabilities that combine to give players a greater degree lethality and more opportunity to earn new loot. DIM works on [[phones, tablets, and desktop|Desktop and Mobile Apps]].
 
 ## User Guide
 
