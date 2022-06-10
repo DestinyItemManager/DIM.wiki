@@ -16,7 +16,7 @@
 ### Pages
 
 * [[Inventory]]
-* [Progress](https://destinyitemmanager.fandom.com/wiki/Progress)
+* [[Progress]]
 * [Vendors](https://destinyitemmanager.fandom.com/wiki/Vendors)
 * [Records](https://destinyitemmanager.fandom.com/wiki/Records)
 * [Loadout Optimizer](https://destinyitemmanager.fandom.com/wiki/Loadout_Optimizer)
