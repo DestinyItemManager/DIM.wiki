@@ -1,1 +1,0 @@
-Moved to [the DIM user guide](https://destinyitemmanager.fandom.com/wiki/Troubleshooting).
