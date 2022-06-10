@@ -44,18 +44,6 @@
 * [Randomize Loadout](https://destinyitemmanager.fandom.com/wiki/Randomize)
 * [Custom Stat Total](https://destinyitemmanager.fandom.com/wiki/Custom_Stat_Total)
 
-## Platform Support
-
-* Browsers
-  * Chrome
-  * Firefox
-  * Safari
-  * MS Edge
-* Mobile Browsers
-  * iOS (Mobile Safari)
-  * Android (Chrome for Android)
-  * Windows (Edge for Windows)
-
 ## The Team
 
 DIM is managed by [a team of individuals from the Destiny community](https://github.com/DestinyItemManager/DIM/graphs/contributors).
