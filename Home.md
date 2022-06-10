@@ -9,7 +9,7 @@
 ### General
 
 * [[Troubleshooting]]
-* [Sending feedback, bug reports, and suggestions to the team](https://destinyitemmanager.fandom.com/wiki/Feedback)
+* [[Sending feedback, bug reports, and suggestions to the team|Feedback]]
 * [Frequently Asked Questions (FAQ)](https://destinyitemmanager.fandom.com/wiki/Category:FAQ)
 * [Frequently Requested Features](https://github.com/DestinyItemManager/DIM/wiki/Frequently-Requested-Features)
 
