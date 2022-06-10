@@ -10,8 +10,8 @@
 
 * [[Troubleshooting]]
 * [[Sending feedback, bug reports, and suggestions to the team|Feedback]]
-* [Frequently Asked Questions (FAQ)](https://destinyitemmanager.fandom.com/wiki/Category:FAQ)
-* [Frequently Requested Features](https://github.com/DestinyItemManager/DIM/wiki/Frequently-Requested-Features)
+* [Frequently Asked Questions (FAQ)|FAQ]
+* [[Frequently Requested Features]]
 
 ### Pages
 
