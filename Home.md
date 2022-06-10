@@ -1,4 +1,4 @@
-# **DIM, the Item Manager for Destiny**
+# **DIM, the Destiny Item Manager**
 
 <a href="http://destinyitemmanager.com"><img src="https://app.destinyitemmanager.com/favicon-96x96.png" align="left" hspace="10" vspace="6"></a>
 
