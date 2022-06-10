@@ -10,7 +10,7 @@
 
 * [[Troubleshooting]]
 * [[Sending feedback, bug reports, and suggestions to the team|Feedback]]
-* [Frequently Asked Questions (FAQ)|FAQ]
+* [[Frequently Asked Questions (FAQ)|FAQ]]
 * [[Frequently Requested Features]]
 
 ### Pages
