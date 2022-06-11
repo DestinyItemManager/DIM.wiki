@@ -1,19 +1,19 @@
-Click to view a tutorial on YouTube:
+Click to view a tutorial on YouTube:<br/>
 [![](http://img.youtube.com/vi/IEN8Bnehlx4/0.jpg)](http://www.youtube.com/watch?v=IEN8Bnehlx4 "Video Title")
 
-<img width="1150" alt="Screen Shot 2022-06-10 at 6 32 28 PM" src="https://user-images.githubusercontent.com/313208/173167606-d95f503d-9931-4cd9-ac3d-5da75ac2cb18.png">
+<img width="575" alt="Screen Shot 2022-06-10 at 6 32 28 PM" src="https://user-images.githubusercontent.com/313208/173167606-d95f503d-9931-4cd9-ac3d-5da75ac2cb18.png">
 
 DIM's Loadout Optimizer is a power tool designed to help you pick out the perfect set of armor for a particular goal. It helps you maximize stats while taking into account the mods and perks you want to use. Loadout Optimizer can be used to optimize your loadout for specific mods, or to maximize specific stats, or both at once!
 
 ## Quick Start
 Here's how to use the Loadout Optimizer to get the best build:
 
-# Drag the stats on the left into the order you care about
-# In the drop-downs beside each stat, select "Ignore" for any stats you don't care about at all.
-# Select the mods you want to use. Don't try to do stat math in your head, just lock all the mods you plan to use.
-# Select the exotic you want to use, if any.
-# Select your Subclass details, this adds (or subtracts) the stats added by aspects and fragments.
-# Further refine using the search field.
+* Drag the stats on the left into the order you care about
+* In the drop-downs beside each stat, select "Ignore" for any stats you don't care about at all.
+* Select the mods you want to use. Don't try to do stat math in your head, just lock all the mods you plan to use.
+* Select the exotic you want to use, if any.
+* Select your Subclass details, this adds (or subtracts) the stats added by aspects and fragments.
+* Further refine using the search field.
 
 This is the quickest way to get to the build you want! If you want to know more about all the features and options, read on...
 
@@ -36,7 +36,7 @@ You can click the "Save Loadout" button on any stat mix to open the [[Loadouts|l
 ## Comparing & Saving Over Existing Loadouts
 You can click the "Compare Loadout" button on any stat mix to compare that stat mix to an existing loadout and then save over it. This allows for quick loadout updating when you get new items that could potentially be better for your Loadout. 
 
-<img width="1133" alt="Screen Shot 2022-06-10 at 6 33 31 PM" src="https://user-images.githubusercontent.com/313208/173167649-4c0202cd-31f7-40a1-8bc0-06108cdde3a8.png">
+<img width="566" alt="Screen Shot 2022-06-10 at 6 33 31 PM" src="https://user-images.githubusercontent.com/313208/173167649-4c0202cd-31f7-40a1-8bc0-06108cdde3a8.png">
 
 # Stat Values
 When building stat mixes, the Loadout Optimizer only considers the armor's *base stats* - stats without considering any existing mods on the item. If you want to build sets that rely on mods for stat boosts, you should **Select** the mods you want using the filter bar, and then those mods' stat bonuses will be included in the calculated stat mixes.
