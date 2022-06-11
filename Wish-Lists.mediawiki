@@ -25,4 +25,4 @@ https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxx
 https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxxy/panda_shadowkeep_pvp.txt
 
 == Modifying or creating your own lists ==
-It's very simple to create your own list or edit (add/remove items) to an existing list. See the [[Creating Wish Lists]] page for more information.
+It's very simple to create your own list or edit (add/remove items) to an existing list. See the [https://github.com/DestinyItemManager/DIM/blob/master/docs/COMMUNITY_CURATIONS.md Creating Wish Lists] page for more information.
