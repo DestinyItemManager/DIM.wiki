@@ -1,0 +1,30 @@
+DIM allows you to build, save, and apply collections of equipped and unequipped items, mods, and subclass configuration in a Loadouts. You can quickly create a loadout from the Loadouts tab or the [[Inventory#Character Header|Character Header]]. For advanced armor loadouts, visit the [[Loadout Optimizer]] page. 
+
+== Share Loadouts ==
+You can [[Share Loadouts]] with any other player. Try it out!
+
+== Mods in Loadouts ==
+In the Bungie 30th Anniversary DLC patch, 3rd party apps were given the ability to change mods on armor, and perks on weapons. Read more about [[Mods in Loadouts]]. 
+== Quick Loadout tool ==
+=== Creating a new Loadout ===
+
+# Click the [[Inventory#Character Header|Character Header]] you want to create a loadout for.
+# Press <code>+ Create Loadout</code> for a new blank loadout.
+#Drag items from your inventory to add them to the loadout. Or, click the buttons in each slot to bring up a sheet that lets you search for and choose an item.
+#Name the loadout in the panel, add items, and save.
+
+[[File:Loadout_from_Header_.png|frameless|507x507px]]
+=== Loadout panel ===
+Loadouts by default will be specific to the character class you've opened the panel with. They also be generic to "any class" (useful for weapon-only or mod loadouts). 
+
+* Drag items into the panel from inventory (or other loadouts on the Loadouts page), or click the buttons for each slot to choose items.
+* Items can be equipped or just added as an inventory item. Double click an item to toggle between equipped or unequipped.
+* "Move other items away" will clear your inventory from all items that are not part of the loadout (similar to the [[Farming Mode]] feature.)
+* The <code>+ Fill in using equipped</code> button will add all items that are currently equipped to the character you opened the panel from.
+* Use the Optimize Armor button to launch the [[Loadout Optimizer]] to edit armor. To save the armor choices, hit "Compare" in the Loadout Optimizer and save.
+
+[[File:Screen Shot 2022-03-25 at 11.25.44 AM.png|frameless|938x938px]]
+== Equipping a loadout ==
+
+
+[[File:Loadout Equip.png|frameless|500x500px]]
