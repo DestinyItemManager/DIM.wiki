@@ -25,7 +25,7 @@
 
 ### Features
 * [[Item Search]]
-* [Loadouts](https://destinyitemmanager.fandom.com/wiki/Loadouts)
+* [[Loadouts]]
 * [[Desktop and Mobile Apps]]
 * [Tags and Notes](https://destinyitemmanager.fandom.com/wiki/Tags_and_Notes)
 * [Wish Lists](https://destinyitemmanager.fandom.com/wiki/Wish_Lists)
