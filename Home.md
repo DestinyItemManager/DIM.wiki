@@ -35,7 +35,7 @@
 * [[Infusion Fuel Finder]]
 * [[DIM Sync]]
 * [[Spreadsheets]]
-* [New Items](https://destinyitemmanager.fandom.com/wiki/New_Items)
+* [[New Items]]
 * [Farming Mode](https://destinyitemmanager.fandom.com/wiki/Farming_Mode)
 * [Accounts and Login](https://destinyitemmanager.fandom.com/wiki/Accounts_and_Login)
 * [Randomize Loadout](https://destinyitemmanager.fandom.com/wiki/Randomize)
