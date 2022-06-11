@@ -2,6 +2,7 @@
 stat bonuses are quite complicated and depend on the item
 
 see: [[Item Popups#Perks and Mods]]
+
 ==A vendor is missing from my vendors page==
 Try switching between your characters on the vendors page - not all of them have unlocked all vendors. If you're looking for Petra, you need to be in the Dreaming City to see her.
 
@@ -22,10 +23,10 @@ DIM is already an app - a web app. Check out our [[Desktop and Mobile Apps]] gui
 == How can I include the effects of a mod in the Loadout Optimizer? ==
 The Loadout Optimizer works on base stats (without mods/masterwork) and only includes stats from mods you have locked. Lock any mod to have its stat bonuses included in the stat calculations.
 
-see: [[Loadout_Optimizer#Mods_and_Perks]]
+see: [[Loadout Optimizer]]
 
 == How can I clear all non-equipped items from my active character? ==
-Search <kbd>-is:equipped is:haspower is:incurrentchar</kbd> (maybe ★ it too!), click the vault header, and select "Transfer Search".
+Search <code>-is:equipped is:haspower is:incurrentchar</code> (maybe ★ it too!), click the vault header, and select "Transfer Search".
 
 == Can I delete items from DIM? ==
 No, the API Bungie provides for us does not allow deleting items.
