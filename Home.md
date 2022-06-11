@@ -39,7 +39,7 @@
 * [[Farming Mode]]
 * [[Accounts and Login]]
 * [[Randomize Loadout]]
-* [Custom Stat Total](https://destinyitemmanager.fandom.com/wiki/Custom_Stat_Total)
+* [[Custom Stat Total]]
 
 ## The Team
 
