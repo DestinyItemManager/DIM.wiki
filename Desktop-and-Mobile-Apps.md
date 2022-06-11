@@ -14,11 +14,12 @@ In the browser's address bar, click the "+" icon and select "Install". Or, open 
 
 DIM can be [installed directly from the Google Play app store](https://play.google.com/store/apps/details?id=com.destinyitemmanager.app&hl=en_US&gl=US). Or, if you already have the website open, in the browser hamburger/3 dots menu, select "Add to Home Screen".  Or, open DIM's menu and select "Install DIM". It's all the same!
 
-![Installing_DIM_from_Chrome_Android_menu](https://user-images.githubusercontent.com/313208/173168228-4c12675e-3d08-4900-bd50-03af8e57eace.png)
-![Screenshot_20200526-101850%7E2](https://user-images.githubusercontent.com/313208/173168287-beb7cb6a-2ac0-4b84-867e-929039f4dabe.png)
+<img src="https://user-images.githubusercontent.com/313208/173168228-4c12675e-3d08-4900-bd50-03af8e57eace.png" width="250">
+<img src="https://user-images.githubusercontent.com/313208/173168287-beb7cb6a-2ac0-4b84-867e-929039f4dabe.png" width="250">
 
 Then you need to accept the next popup.
-![Chrome_Android_Add_to_Home_Screen-Install](https://user-images.githubusercontent.com/313208/173168303-c30bc638-a5a6-4004-b0ee-74c44021be2a.png)
+
+<img src="https://user-images.githubusercontent.com/313208/173168303-c30bc638-a5a6-4004-b0ee-74c44021be2a.png" width="250">
 
 ## Windows
 
@@ -26,13 +27,13 @@ DIM can be installed as a [Windows App](https://www.microsoft.com/en-us/p/destin
 
 ## Steam
 
-Using DIM from Steam is '''UNSUPPORTED''' by the DIM team, because we cannot test and debug the app there, and Valve often breaks the browser. If it works, great! If it doesn't, there's often not much we can do to fix it.
+Using DIM from Steam is **UNSUPPORTED** by the DIM team, because we cannot test and debug the app there, and Valve often breaks the browser. If it works, great! If it doesn't, there's often not much we can do to fix it.
 
 DIM can be set as the home page for the Steam Overlay, so you can use a shortcut (Shift+Tab by default) to show DIM over your game without switching windows. Open Steam Settings (from the "Steam" menu), click on "Web Browser", and change the home page to https://app.destinyitemmanager.com.
 
 Note that it's hard for the DIM team to test in the Steam Overlay, and often the Steam Overlay's browser version has bugs or is out of date, so DIM may not work for you in the Overlay. If it doesn't work, you can access it through a browser or any of the other installation techniques on this page.
 
-== Shortcut Extension ==
+## Shortcut Extension
 You can add a button to your browser that will launch the DIM website in a tab. This isn't installing DIM, it's just installing a link to DIM.
 
 * [Install for Chrome](https://chrome.google.com/webstore/detail/destiny-item-manager-shor/apghicjnekejhfancbkahkhdckhdagna?hl=en)
