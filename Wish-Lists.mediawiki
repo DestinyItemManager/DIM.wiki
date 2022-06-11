@@ -14,7 +14,8 @@ If you choose to use an external source, that selection will override any file l
 == Using multiple premade lists ==
 You can add multiple URLs in settings if you'd like to only track a subset of voltron. It may also be useful if you'd like to use voltron.txt as a base and want to add a handful of items, but don't want to constantly rebuild your list if voltron is updated.
 
-For example, pasting the following (new lines + spaces are trimmed) will just give you PvP rolls by PandaPaxxy.<syntaxhighlight lang="html">
+For example, pasting the following (new lines + spaces are trimmed) will just give you PvP rolls by PandaPaxxy.
+
 https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxxy/panda_black_armory_pvp_picks.txt|
 https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxxy/panda_forsaken_pvp_rolls.txt|
 https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxxy/panda_missing_black_armory_pvp.txt|
@@ -22,7 +23,6 @@ https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxx
 https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxxy/panda_salvation_pvp.txt|
 https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxxy/panda_season_drifter_pvp.txt|
 https://raw.githubusercontent.com/48klocs/dim-wish-list-sources/master/PandaPaxxy/panda_shadowkeep_pvp.txt
-</syntaxhighlight>
 
 == Modifying or creating your own lists ==
 It's very simple to create your own list or edit (add/remove items) to an existing list. See the [[Creating Wish Lists]] page for more information.
