@@ -29,7 +29,7 @@
 * [[Desktop and Mobile Apps]]
 * [[Tags and Notes]]
 * [[Wish Lists]]
-* [Item Popups](https://destinyitemmanager.fandom.com/wiki/Item_Popups)
+* [[Item Popups]]
 * [Armory](https://destinyitemmanager.fandom.com/wiki/Armory)
 * [Compare](https://destinyitemmanager.fandom.com/wiki/Compare)
 * [Infusion Fuel Finder](https://destinyitemmanager.fandom.com/wiki/Infusion_Fuel_Finder)
