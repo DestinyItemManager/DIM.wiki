@@ -22,7 +22,6 @@
 * [[Loadout Optimizer]]
 * [[Organizer]]
 * [[Settings]]
-* [Activities (D1)](https://destinyitemmanager.fandom.com/wiki/Activities)
 * [D1 Loadout Optimizer](https://destinyitemmanager.fandom.com/wiki/D1_Loadout_Optimizer)
 
 ### Features
