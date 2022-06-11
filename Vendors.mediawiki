@@ -1,0 +1,10 @@
+The Vendors page lets you view all the game's vendors and what they have available.
+
+== Only Show Uncollected Items ==
+By enabling this option, the vendors view will be narrowed down to show only items which are collectible/unlockable (in Collections, for example) that you haven't already unlocked.
+
+== Vendor Characters ==
+What shows up on the vendor page depends on which of your characters you have selected, and some other conditions.
+
+* Petra doesn't show up in the API unless the character is logged in and standing in the Dreaming City.
+
