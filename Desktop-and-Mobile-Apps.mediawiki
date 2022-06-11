@@ -1,0 +1,41 @@
+DIM is a website that can be used on any device with a recent web browser. You can get a more app-like experience on mobile or desktop by "installing" DIM through Chrome or Safari. Keep in mind that while there are benefits like removing browser toolbars and showing up in app switchers, '''all of these are the same DIM website'''.
+
+== iOS (iPhone/iPad) ==
+[https://apps.apple.com/app/destiny-item-manager/id1600203128 DIM is available in the App Store]. However, you don't need the App Store to install it to your home screen and get the exact same experience! Open up the DIM website, then hit the "share" button, then select "Add to Home Screen", or open DIM's menu and select "Install DIM". Here's a video explanation:
+
+[[File:Add_DIM_as_an_App_in_iOS]]
+<br />
+
+== Chrome Desktop (Windows/macOS/Linux) ==
+In the browser's address bar, click the "+" icon and select "Install". Or, open DIM's menu and select "Install DIM".
+
+[[File:Installing DIM from Chrome.png|frameless|600x600px]]
+<br />
+
+== Android ==
+DIM can be [https://play.google.com/store/apps/details?id=com.destinyitemmanager.app&hl=en_US&gl=US installed directly from the Google Play app store]. Or, if you already have the website open, in the browser hamburger/3 dots menu, select "Add to Home Screen".  Or, open DIM's menu and select "Install DIM". It's all the same!
+
+[[File:Installing DIM from Chrome Android menu.png|frameless]]
+[[File:Screenshot 20200526-101850~2.png|frameless]]
+
+Then you need to accept the next popup.
+
+[[File:Chrome Android Add to Home Screen-Install.png|frameless]]
+
+== Windows ==
+
+DIM can be installed as a [https://www.microsoft.com/en-us/p/destiny-item-manager-dim/9p8q2xrw9cv7#activetab=pivot:overviewtab Windows App] from the Microsoft App Store. Note that some people have seen problems where Windows will uninstall the app automatically - make sure your Windows is updated, and if that doesn't work, try one of the other installation techniques.
+
+== Steam ==
+
+Using DIM from Steam is '''UNSUPPORTED''' by the DIM team, because we cannot test and debug the app there, and Valve often breaks the browser. If it works, great! If it doesn't, there's often not much we can do to fix it.
+
+DIM can be set as the home page for the Steam Overlay, so you can use a shortcut (Shift+Tab by default) to show DIM over your game without switching windows. Open Steam Settings (from the "Steam" menu), click on "Web Browser", and change the home page to https://app.destinyitemmanager.com.
+
+Note that it's hard for the DIM team to test in the Steam Overlay, and often the Steam Overlay's browser version has bugs or is out of date, so DIM may not work for you in the Overlay. If it doesn't work, you can access it through a browser or any of the other installation techniques on this page.
+
+== Shortcut Extension ==
+You can add a button to your browser that will launch the DIM website in a tab:
+
+* [https://chrome.google.com/webstore/detail/destiny-item-manager-shor/apghicjnekejhfancbkahkhdckhdagna?hl=en Install for Chrome]
+* [https://addons.mozilla.org/en-US/firefox/addon/destiny-item-manager-link/ Install for Firefox]
