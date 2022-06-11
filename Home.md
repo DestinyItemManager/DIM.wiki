@@ -33,7 +33,7 @@
 * [[Armory]]
 * [[Compare]]
 * [[Infusion Fuel Finder]]
-* [DIM Sync](https://destinyitemmanager.fandom.com/wiki/DIM_Sync)
+* [[DIM Sync]]
 * [Spreadsheets](https://destinyitemmanager.fandom.com/wiki/Spreadsheets)
 * [New Items](https://destinyitemmanager.fandom.com/wiki/New_Items)
 * [Farming Mode](https://destinyitemmanager.fandom.com/wiki/Farming_Mode)
