@@ -17,7 +17,7 @@
 
 * [[Inventory]]
 * [[Progress]]
-* [Vendors](https://destinyitemmanager.fandom.com/wiki/Vendors)
+* [[Vendors]]
 * [Records](https://destinyitemmanager.fandom.com/wiki/Records)
 * [Loadout Optimizer](https://destinyitemmanager.fandom.com/wiki/Loadout_Optimizer)
 * [Organizer](https://destinyitemmanager.fandom.com/wiki/Organizer)
