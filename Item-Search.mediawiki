@@ -8,7 +8,7 @@ DIM's search language is simple but powerful, supporting logical operators and g
 
 == Saved and Recent Searches ==
 
-All the searches you do are saved to [[DIM Sync]] and are available from all your devices. Clicking in the search bar shows a list of recent searches, and as you type, searches from your history will be suggested. If you like a particular search, you can click the ★ button to favorite it, and it will show up at the top of the list for new searches.
+All the searches you do are saved to [[DIM Sync]] and are available from all your devices. Clicking in the search bar shows a list of recent searches, and as you type, searches from your history will be suggested. If you like a particular search, you can click the ★ button to favorite it, and it will show up at the top of the list for new searches. Searches must be valid and can be no longer than 2048 characters.
 
 == Filter Help ==
 
