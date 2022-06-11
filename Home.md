@@ -30,7 +30,7 @@
 * [[Tags and Notes]]
 * [[Wish Lists]]
 * [[Item Popups]]
-* [Armory](https://destinyitemmanager.fandom.com/wiki/Armory)
+* [[Armory]]
 * [Compare](https://destinyitemmanager.fandom.com/wiki/Compare)
 * [Infusion Fuel Finder](https://destinyitemmanager.fandom.com/wiki/Infusion_Fuel_Finder)
 * [DIM Sync](https://destinyitemmanager.fandom.com/wiki/DIM_Sync)
