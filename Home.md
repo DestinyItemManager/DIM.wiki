@@ -24,7 +24,7 @@
 * [[Settings]]
 
 ### Features
-* [Item Search](https://destinyitemmanager.fandom.com/wiki/Item_Search)
+* [[Item Search]]
 * [Loadouts](https://destinyitemmanager.fandom.com/wiki/Loadouts)
 * [[Desktop and Mobile Apps]]
 * [Tags and Notes](https://destinyitemmanager.fandom.com/wiki/Tags_and_Notes)
