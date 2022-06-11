@@ -29,7 +29,7 @@
 ### Features
 * [Item Search](https://destinyitemmanager.fandom.com/wiki/Item_Search)
 * [Loadouts](https://destinyitemmanager.fandom.com/wiki/Loadouts)
-* [Desktop and Mobile Apps](https://destinyitemmanager.fandom.com/wiki/Desktop_and_Mobile_Apps)
+* [[Desktop and Mobile Apps]]
 * [Tags and Notes](https://destinyitemmanager.fandom.com/wiki/Tags_and_Notes)
 * [Wish Lists](https://destinyitemmanager.fandom.com/wiki/Wish_Lists)
 * [Item Popups](https://destinyitemmanager.fandom.com/wiki/Item_Popups)
