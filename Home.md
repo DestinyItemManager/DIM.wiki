@@ -28,7 +28,7 @@
 * [[Loadouts]]
 * [[Desktop and Mobile Apps]]
 * [[Tags and Notes]]
-* [Wish Lists](https://destinyitemmanager.fandom.com/wiki/Wish_Lists)
+* [[Wish Lists]]
 * [Item Popups](https://destinyitemmanager.fandom.com/wiki/Item_Popups)
 * [Armory](https://destinyitemmanager.fandom.com/wiki/Armory)
 * [Compare](https://destinyitemmanager.fandom.com/wiki/Compare)
