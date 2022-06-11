@@ -1,0 +1,26 @@
+The Compare tool allows you to compare several items in a horizontal row. If you're on desktop, consider using the [[Organizer]] for more powerful comparison.
+
+## Panel Overview
+
+<img width="1257" alt="Screen Shot 2022-06-10 at 7 14 20 PM" src="https://user-images.githubusercontent.com/313208/173168810-a9d98094-a04d-4ec8-8a2a-d724a05508fb.png">
+
+![Compare_Menu_Scale](https://user-images.githubusercontent.com/313208/173168804-13874a57-4eaa-4658-be59-a2b84638ddf8.png)
+
+The Compare menu uses a coloring gradient to compare stat values. Colors closer to the left are better while blue means "best."
+
+The item you opened Compare from is highlighted with a gold title.
+
+You can click the "Open in [[Organizer]]" button to open the same items in the Organizer, which has more columns and sorting options.
+
+## Opening the comparison panel
+
+### Triggering from the [[Search|Item Search]] bar
+
+<img width="500" src="https://user-images.githubusercontent.com/313208/173168852-db62e1e4-1803-44a9-9082-01f8d6e1962d.png">
+
+### Triggering from the [[Item Popups]]
+
+You can also type "C" with an item open.
+
+<img width="233" alt="Screen Shot 2022-06-10 at 7 15 23 PM" src="https://user-images.githubusercontent.com/313208/173168832-e2dea149-5686-4f3b-9b8d-59d77f519851.png">
+
