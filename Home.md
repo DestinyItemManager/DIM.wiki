@@ -21,7 +21,7 @@
 * [[Records]]
 * [[Loadout Optimizer]]
 * [[Organizer]]
-* [Settings](https://destinyitemmanager.fandom.com/wiki/Settings)
+* [[Settings]]
 * [Record Books (D1)](https://destinyitemmanager.fandom.com/wiki/Record_Books)
 * [Activities (D1)](https://destinyitemmanager.fandom.com/wiki/Activities)
 * [D1 Loadout Optimizer](https://destinyitemmanager.fandom.com/wiki/D1_Loadout_Optimizer)
