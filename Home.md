@@ -37,7 +37,7 @@
 * [[Spreadsheets]]
 * [[New Items]]
 * [[Farming Mode]]
-* [Accounts and Login](https://destinyitemmanager.fandom.com/wiki/Accounts_and_Login)
+* [[Accounts and Login]]
 * [Randomize Loadout](https://destinyitemmanager.fandom.com/wiki/Randomize)
 * [Custom Stat Total](https://destinyitemmanager.fandom.com/wiki/Custom_Stat_Total)
 
