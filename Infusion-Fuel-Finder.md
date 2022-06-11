@@ -1,0 +1,1 @@
+The Infusion Fuel Finder helps you decide which items to infuse into an item, or to infuse an item into. DIM cannot actually perform the infusion, but it can move both items into your inventory.
