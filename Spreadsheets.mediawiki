@@ -3,5 +3,3 @@ From the [[Organizer]] or [[Settings]] page, you can export Spreadsheets of your
 
 == Importing Tags and Notes ==
 If you have a .csv file containing columns labeled <code>Id</code>, <code>Hash</code>, <code>Tag</code>, and <code>Notes</code> (and any number of other columns that are ignored), you can re-import the file  "Import tags/notes from CSV" button on the [[Settings]] page. This will overwrite the tags and notes for each item in your spreadsheet.
-
-[[File:Spreadsheet.png|frameless|700x700px]]
