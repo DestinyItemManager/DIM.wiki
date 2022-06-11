@@ -19,7 +19,7 @@
 * [[Progress]]
 * [[Vendors]]
 * [[Records]]
-* [Loadout Optimizer](https://destinyitemmanager.fandom.com/wiki/Loadout_Optimizer)
+* [[Loadout Optimizer]]
 * [Organizer](https://destinyitemmanager.fandom.com/wiki/Organizer)
 * [Settings](https://destinyitemmanager.fandom.com/wiki/Settings)
 * [Record Books (D1)](https://destinyitemmanager.fandom.com/wiki/Record_Books)
