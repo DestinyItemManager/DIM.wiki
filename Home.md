@@ -30,16 +30,19 @@
 * [[Tags and Notes]]
 * [[Wish Lists]]
 * [[Item Popups]]
+* [[Community Insights]]
 * [[Armory]]
 * [[Compare]]
 * [[Infusion Fuel Finder]]
 * [[DIM Sync]]
 * [[Spreadsheets]]
 * [[New Items]]
+* [[Item Feed]]
 * [[Farming Mode]]
 * [[Accounts and Login]]
 * [[Randomize Loadout]]
 * [[Custom Stat Total]]
+* [[Elgato Stream Deck Integration]]
 
 ## The Team
 
