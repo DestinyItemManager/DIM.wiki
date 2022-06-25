@@ -1,0 +1,3 @@
+The Item Feed is a sidebar (or separate page in the mobile view) that shows all the items in your inventory in the order you acquired them. This feed is meant to help you deal with items as they drop, by [[tagging them|Tags and Notes]]. By default, items are hidden from the feed once they are tagged. This helps to keep a clean vault. You can open [[Item Popups]] from any of the items and use it to launch tools like [[Compare]] to help make the decision on how to tag your item.
+
+<img width="299" alt="Screen Shot 2022-06-25 at 4 39 03 PM" src="https://user-images.githubusercontent.com/313208/175793680-4162f356-7b21-491a-b5f2-e0f573ddfce9.png">
