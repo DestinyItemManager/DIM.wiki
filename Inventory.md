@@ -14,7 +14,6 @@ The [[Settings]] page has various controls and customizations to change the disp
 ## Character Header
 The character header contains information about the character, including current light level, max light level, and other stats. Clicking on a character header will open a dropdown with various automated functions that you can perform on a character. This includes [[Farming Mode]], [[Loadouts]], moving items from an [[Item Search]], and a function quickly applying a loadout to hit your maximum power.
 
-
 ### Character header
 
 <img width="243" alt="Screen Shot 2022-06-10 at 6 23 30 PM" src="https://user-images.githubusercontent.com/313208/173167274-c3feac6c-1088-472a-911b-cc1e2b5e9cbb.png">
@@ -22,3 +21,11 @@ The character header contains information about the character, including current
 ### Character Header dropdown menu
 
 <img width="316" alt="Screen Shot 2022-06-10 at 6 23 38 PM" src="https://user-images.githubusercontent.com/313208/173167276-929909ac-ec12-473e-900e-a5c4beafc805.png">
+
+## Single Character Mode
+
+By clicking the ≫ icon next to your characters (or turning on or off Single Character Mode in settings) you can enter or exit Single Character Mode. In this mode, only your active character is shown, and the inventory of other characters is shown as if they were all in the vault. Also, armor from other classes are hidden from the vault. This allows you to focus on playing one character and gives more space for items on the screen.
+
+## Item Feed
+
+On Desktop, you can expand the [[Item Feed]] on the Inventory screen to help keep track of new items.
