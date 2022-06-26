@@ -42,6 +42,7 @@
 * [[Accounts and Login]]
 * [[Randomize Loadout]]
 * [[Custom Stat Total]]
+* [[Auto Refresh]]
 * [[Elgato Stream Deck Integration]]
 
 ## The Team
