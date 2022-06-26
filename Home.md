@@ -47,7 +47,7 @@
 
 ## The Team
 
-DIM is managed by [a team of individuals from the Destiny community](https://github.com/DestinyItemManager/DIM/graphs/contributors). We welcome contributions - start with the "Good First Issue" tag in our issue tracker.
+DIM is managed by [a team of individuals from the Destiny community](https://github.com/DestinyItemManager/DIM/graphs/contributors). We welcome contributions - start with the "Good First Issue" tag in our issue tracker or [visit our Discord](https://discord.gg/UK2GWC7) if you have an idea.
 
 ## Developer Setup
 
