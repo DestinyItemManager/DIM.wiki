@@ -1,4 +1,4 @@
-[This User Guide](https://github.com/DestinyItemManager/DIM/wiki) and the [README](https://github.com/DestinyItemManager/DIM) contain a lot of information; please take your time and read them carefully.
+This [User Guide](https://github.com/DestinyItemManager/DIM/wiki) and the [README](https://github.com/DestinyItemManager/DIM) contain a lot of information; please take your time and read them carefully.
 
 We provide [a detailed change log](https://github.com/DestinyItemManager/DIM/releases) for each release.
 
