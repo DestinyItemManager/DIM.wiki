@@ -8,7 +8,7 @@ One big difference with DIM Sync is that it syncs your data across all different
 
 We hope the switch to DIM Sync is a good experience and that everyone enjoys easier, more reliable sync and backup system. However, if you don't want to use DIM Sync, you can disable it in Settings and delete all your data from our servers. Just know that if you do that, your data will only be stored locally on your device so it **will get lost at some point** when the browser decides to empty storage or you clear browsing history.
 
-== Troubleshooting ==
+## Troubleshooting
 
 * Enabling DIM Sync will automatically start a download of a backup file. This contains your settings/tags/notes. If any of your information goes missing but you have this file, don't panic! Bring your backup file (dim-data.json) to the :gear: Settings menu and use Import Data Backup.
 * If you want, you can manually save a copy of your data beforehand, with Download Data Backup in the :gear: Settings menu.
