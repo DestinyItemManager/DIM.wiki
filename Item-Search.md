@@ -11,6 +11,8 @@ DIM's search language is simple but powerful, supporting logical operators and g
 
 All the searches you do are saved to [[DIM Sync]] and are available from all your devices. Clicking in the search bar shows a list of recent searches, and as you type, searches from your history will be suggested. If you like a particular search, you can click the ★ button to favorite it, and it will show up at the top of the list for new searches. Searches must be valid and can be no longer than 2048 characters.
 
+You can give saved searches names: `/* My Favorite Search */ is:handcannon`.
+
 ## Filter Help
 
 If you select the "Filter help..." item in the dropdown, DIM will show you a list of all the possible searches, and true to form, you can search through all of them. If you are looking for a particular search term, you can find it here.
