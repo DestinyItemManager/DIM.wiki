@@ -31,7 +31,7 @@ To keep the page from crashing, DIM limits the number of possibilities it'll cal
 
 ## Saving Loadouts
 
-You can click the "Save Loadout" button on any stat mix to open the [[Loadouts|loadout editor]] pre-filled with those armor pieces. If you save that loadout, you can then apply it from the [[Inventory|inventory]] screen. You can also hit "Equip" to immediately equip the armor and try it out.
+You can click the "Save Loadout" button on any stat mix to open the [[loadout editor|Loadouts]] pre-filled with those armor pieces. If you save that loadout, you can then apply it from the [[Inventory]] screen. You can also hit "Equip" to immediately equip the armor and try it out.
 
 ## Comparing & Saving Over Existing Loadouts
 You can click the "Compare Loadout" button on any stat mix to compare that stat mix to an existing loadout and then save over it. This allows for quick loadout updating when you get new items that could potentially be better for your Loadout. 
@@ -47,7 +47,7 @@ The real power of the Loadout Optimizer comes from the filter bar on the left si
 
 ### Search
 
-You can enter any [[Item Search|item search term]] into the search bar in the header and the possibilities will be limited to match your search. Helpfully, if the search wouldn't match any items in a category of items (for example, there were no matching helmets for a search of `perk:"Light Reactor"`) then the filter doesn't apply to that category.
+You can enter any [[item search term|Item Search]] into the search bar in the header and the possibilities will be limited to match your search. Helpfully, if the search wouldn't match any items in a category of items (for example, there were no matching helmets for a search of `perk:"Light Reactor"`) then the filter doesn't apply to that category.
 
 Some good example searches are `not:exotic` to exclude all exotic armor, `tag:favorite` to include only your favorite items, or `"vigil of heroes"` to build a loadout based on an armor set. `-is:inloadout` will exclude any armor that's already in another loadout.
 
