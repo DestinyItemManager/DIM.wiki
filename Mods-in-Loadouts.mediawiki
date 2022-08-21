@@ -8,7 +8,6 @@ In the Bungie 30th Anniversary DLC patch (released December 7th, 2021), 3rd part
 # DIM saves mods separately from items, and automatically chooses where the mods will go. We will improve this algorithm over time but we want you to focus on the mods you want to use, not puzzling out where they go. If all the mods in your loadout are already on your armor, DIM won't change anything. We're planning on making it so you can manually place mods on specific armor pieces in the future.
 # Equipping mods is ''very slow''. Bungie's API currently takes about 2 seconds to change each mod, and as mentioned above we also clear out mods that aren't in the loadout. We're seeing what we can do on our end to speed this up.
 # If you've configured your subclass in your loadout with abilities, aspects, and fragments, DIM will configure it when you apply the loadout.
-# You cannot save ornaments or shaders into your loadout yet. We're excited to introduce "Look Loadouts" in the future.
 # You cannot save perk configurations for weapons in loadouts. [[Feedback|Let us know]] if that's something you want to see.
 
 == Adding Mods to Loadouts from Loadout Optimizer ==
