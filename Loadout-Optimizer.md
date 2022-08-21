@@ -75,7 +75,8 @@ Great loadouts require a good choice of mods. By default, Loadout Optimizer igno
 Great loadouts are typically built around an exotic armor piece. You can use "Select Exotic" to choose the exotic you want and let Optimizer determine which copy of that exotic will work best in your loadout if you multiple copies of the same exotic.  
 
 ### Subclass
-Optimizer allows you to also select Subclass details that can affect your stats. As the light classes get updated during Witch Queen to also have stat altering aspects and fragments, those will be added as well.  
+Optimizer allows you to also select Subclass details, which will be saved into the Loadout so that applying your Loadout equips and configures that Subclass.
+This is useful because fragments can give you some +10 stat boosts or -10 stat penalties that Loadout Optimizer will account for in its calculations if you select them.
 
 ### Locked and Excluded Items
 
