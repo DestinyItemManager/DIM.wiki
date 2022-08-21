@@ -23,7 +23,7 @@ Loadouts by default will be specific to the character class you've opened the pa
 ## Share Loadouts
 You can [[Share Loadouts]] with any other player. Try it out!
 
-## Mods in Loadouts
+## Mods and Fashion in Loadouts
 In the Bungie 30th Anniversary DLC patch, 3rd party apps were given the ability to change mods on armor, and perks on weapons. Read more about [[Mods in Loadouts]]. 
 
 ## Quick Loadout tool (Inventory)

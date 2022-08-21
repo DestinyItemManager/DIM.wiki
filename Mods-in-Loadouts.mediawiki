@@ -19,3 +19,10 @@ The [[Loadouts]] Editor also has a button in the Mods section with a "+" in it -
 
 == Previewing Mod Placement ==
 Click "Show Mod Placement" from the Loadouts page or Loadout Editor to check whether all mods will fit on the armor you have selected. Your loadout doesn't have to have armor - you can create a mods-only loadout that'll try to apply the selected mods to your current armor (but remember to add ALL the mods you want!)
+
+== Configuring Armor Fashion ==
+Clicking the "Choose Fashion" button in the Loadout Editor allows you to configure armor shaders and ornaments for this Loadout.
+Fashion-only Loadouts are possible - similarly to armor mods, DIM will apply the fashion to whatever armor you have equipped after
+moving Loadout items.
+
+You currently cannot save shaders or ornaments for weapons, ghosts, sparrows or ships, but this is something we'd like to support in the future.
