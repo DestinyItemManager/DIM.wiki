@@ -22,7 +22,13 @@ If you select the "Filter help..." item in the dropdown, DIM will show you a lis
 You can start a search by pressing "F", or "Shift+F" to clear the current search and start a new one. While you are in the search field, you can navigate search suggestions using the arrow keys and select one with "Enter". Hitting "Tab" will autocomplete a filter suggestion that's underlined in the menu. Hitting "Esc" will clear the search bar.
 
 ## Bulk Actions
-Once you have items selected by a search, you can apply bulk operations to them. Click the tag icon and you can choose to tag or lock/unlock items matching the search. Click the compare icon (two boxes overlapping) to open [[Compare]] with the selected items. Use [[Organizer]] for more powerful bulk operations.
+
+Once you have items selected by a search, you can apply bulk operations to them by clicking the three dots in the search bar. Click the tag icon and you can choose to tag or lock/unlock items matching the search. Click the compare icon (two boxes overlapping) to open [[Compare]] with the selected items. Use [[Organizer]] for more powerful bulk operations.
+
+### Strip Sockets
+
+The "Strip Sockets" bulk action opens a menu that allows you to bulk-empty item sockets (Shaders, Ornaments, Mods). Select targeted items with a search first, click the three dots in the search bar, choose which sockets to empty in your items, and hit "Strip [X] Sockets".
+For example, you can search for `is:armor2.0` and choose to remove all seasonal armor mods, or `is:armor2.0 -is:inloadout` and choose to remove all fashion (ornaments and/or shaders) from armor not currently used in any loadout.
 
 ## Moving Items
 Click on any of the character tiles (or the vault tile) and select "Transfer search..." to move all items matching that search to that location.
