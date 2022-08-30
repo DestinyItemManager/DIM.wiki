@@ -1,1 +1,1 @@
-This has moved to [our User Guide wiki](https://destinyitemmanager.fandom.com/wiki/DIM_Sync)
+See [[DIM Sync]].

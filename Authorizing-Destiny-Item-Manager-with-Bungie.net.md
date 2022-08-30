@@ -1,1 +1,1 @@
-This information has moved to [the DIM user guide](https://destinyitemmanager.fandom.com/wiki/Accounts_and_Login)
+See [[Accounts and Login]].
