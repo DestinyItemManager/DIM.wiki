@@ -24,6 +24,7 @@
 * [[Settings]]
 
 ### Features
+* [[Smart Moves]]
 * [[Item Search]]
 * [[Loadouts]]
 * [[Desktop and Mobile Apps]]
