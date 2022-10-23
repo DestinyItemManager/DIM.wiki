@@ -8,7 +8,7 @@ Items can be moved in a couple of different ways:
 * Double click an item to equip it to your "active"/most recently played character.
 * Results of a [[search|Item Search]] can be moved to any character or the vault by choosing "Transfer search" from the Character Header that you want to send the items to.
 
-When items are moved, either manually or through a [[Loadout]] or [[search|Item Search]], we perform [[Smart Moves]] to make sure the items make it where you asked. This can sometimes involve moving *other* items out of the way into the vault or even onto other characters.
+When items are moved, either manually or through a [[loadout|Loadouts]] or [[search|Item Search]], we perform [[Smart Moves]] to make sure the items make it where you asked. This can sometimes involve moving *other* items out of the way into the vault or even onto other characters.
 
 ## Settings
 The [[Settings]] page has various controls and customizations to change the display on the inventory screen. Specifically: [[Settings#Item display]] and [[Settings#Inventory Display]]
