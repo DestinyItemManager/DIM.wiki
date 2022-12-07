@@ -5,3 +5,5 @@ In November 2022, there was a Destiny bug that was triggered by equipping certai
 2. Load up *each* character in game, one by one. Every one of them.
 3. For each character you load, change their emblem to another emblem. You must do this on *every* character.
 4. Reload DIM.
+
+If you do not change the emblem on every character, you will still see the error!
