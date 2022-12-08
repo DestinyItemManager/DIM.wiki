@@ -9,9 +9,10 @@ Sometimes, Bungie needs to bring down the API that DIM and other apps use for a 
 
 1. If your accounts or inventory doesn't load or you can't move items, or you see some missing or incorrect info, try the [official Destiny 2 Companion app](https://www.bungie.net/7/en/destiny/companion). If you have the same problem there, then this is a Bungie.net issue - they're either down for maintenance or this is a bug that affects all apps, not just DIM. You'll have to wait for Bungie.net to come back online.
 2. Check in "About DIM" to make sure you're on a version of DIM that's no more than a week old. We fix bugs quickly. [DIM Beta](https://beta.destinyitemmanager.com) gets fixes first, but also gets bugs first.
-1. Make sure your browser is up to date.
+1. Make sure your browser or mobile OS is up to date. For example DIM only supports iOS versions from the last couple years.
 4. If you were using [https://app.destinyitemmanager.com/](https://app.destinyitemmanager.com/), try [https://beta.destinyitemmanager.com/](https://beta.destinyitemmanager.com/), or vice versa. If one works and the other doesn't, then that version of DIM might have a bug. [Let us know!]
 4. Check to make sure you don't have ad-blockers, firewalls, antivirus, parental controls, or network filters in place that could block `destinyitemmanager.com` or `bungie.net`.
+6. If you've installed an extension such as Clarity, disable it.
 2. Try force reloading DIM - `Ctrl+F5` on Windows, `Cmd+Shift+R` on Mac. 
 3. Try a different browser (for example, Firefox instead of Chrome or vice versa).
 3. If DIM still won't load at all, try clearing your cache - make sure to clear it all for destinyitemmanager.com, not just "last 24 hours". In Chrome, you can visit <code>chrome://settings/siteData?searchSubpage=destinyitemmanager.com</code> and click the trash can next to the version of DIM you want to clear. '''WARNING: If you didn't have [[DIM Sync]] enabled, you will lose all your data when you clear cache! Make sure you have a backup!'''
