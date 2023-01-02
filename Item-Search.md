@@ -3,6 +3,8 @@ Click to view a tutorial on YouTube:<br/>
 
 Search is one of the most powerful features in DIM, allowing you to find and filter by almost any property. To learn about all the possible search terms, select the "Filter help..." item in the search menu.
 
+Also find useful Destiny 2 search queries in [[Item Search Useful Queries]].
+
 ## Search Language
 
 DIM's search language is simple but powerful, supporting logical operators and grouping. "and", "or", and "not" keywords do what they say, and any two terms next to each other are implicitly considered "and". For example, "is:handcannon is:arc" and "is:handcannon and is:arc" are the same. You can negate any term by adding a "-" or using the word "not". For example, "-is:tagged" and "not is:tagged" are all the same. For convenience, filter terms that start with "is:" have a "not:" version, like "not:tagged". You can group terms with parentheses to make more complex searches, like "(is:handcannon is:arc) or (is:sniper is:solar)".
