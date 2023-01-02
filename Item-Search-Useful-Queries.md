@@ -1,5 +1,3 @@
-# Useful Search Queries (D2)
-
 [[Item Search]] is a core part of DIM and works on many of DIM's pages, such as the Organizer, Vendors, Records and Loadout Optimizer pages. The many available filters can be combined to create entirely new expressions for specific search use cases. This page contains some useful Destiny 2 search queries for common workflows.
 
 ## General Tips
