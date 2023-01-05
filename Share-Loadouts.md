@@ -1,6 +1,6 @@
 DIM allows you to share [[Loadouts]] you've created with other Destiny players. Shared Loadouts get short URLs that make them easy to paste into Discord or Twitter.
 
-If you get a shared loadout link, you can open it up, click either the app or beta link, and the loadout will open right up in DIM for you to edit and save.
+If you get a shared loadout link, you can open it up, click either the app or beta link, and the loadout will open right up in DIM for you to edit and save. Alternatively you can click the "Import Loadout" button on the Loadouts page in DIM and paste any shared loadout link there to open the loadout.
 
 Here are some things to keep in mind with shared loadouts:
 
