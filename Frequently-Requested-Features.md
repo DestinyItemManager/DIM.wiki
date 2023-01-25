@@ -10,7 +10,11 @@ We've seen a lot of proposals for ways of subdividing the vault, often manually,
 
 # Separate weapon types when sorting by type
 
-Similar to the previous proposal, we hear a lot of people asking for separators between weapon types in the same way we separate armor by class. We've tried this and it takes up a lot of space and looks awful! We won't be adding this. 
+Similar to the previous proposal, we hear a lot of people asking for separators between weapon types in the same way we separate armor by class. We've tried this and it takes up a lot of space and looks awful!
+
+# Add <something> to the inventory item sort options
+
+Our rule of thumb for sort options is that they should be something that is visible on the item tile, so you can tell by looking at the grid how it's sorted. Beyond that, you're better off using tools that are designed to sort and organize your gear to help you make sense of it, like [[Item Search]], [[Organizer]], or [[Compare]].
 
 # Disable "smart moves"
 
