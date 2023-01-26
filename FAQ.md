@@ -58,3 +58,11 @@ The Bungie.net API that we use for item data cannot accurately return magazine s
 ##  When will the default wish list be updated with new rolls? 
 
 Did new Destiny content just get released? It takes human effort to evaluate the new weapons and make recommendations on them. [[Wish Lists]] typically update a few weeks after the new content drops. You can check if a weapon has any wish listed rolls by clicking its name to open the [[Armory]] view.
+
+## Why does DIM show only one character all of a sudden?
+
+You have enabled [[Single Character Mode|https://github.com/DestinyItemManager/DIM/wiki/Inventory#single-character-mode]] by clicking on the double arrows in the header or by enabling "Single Character Mode" in settings. Disable this to see the rest of your characters.
+
+## Why can't I see all my armor anymore?
+
+You have collapsed the Armor section in your [[Inventory]]. Click the label that says "Armor (click to expand)" to expand it again.
