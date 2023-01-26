@@ -38,6 +38,3 @@ If you use Chrome and previously installed DIM through that and your shortcut di
 * Navigate to <code>chrome://apps/</code>
 * Right click on <code>Destiny Item Manager</code>
 * Click on <code>Create Shortcuts...</code>
-
-## Do some vendors seem to be missing?
-Some vendors (Petra Venj) are linked to your currently-selected character's overall story progression, and some may not be available depending on where your character is in game.
