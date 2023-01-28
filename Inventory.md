@@ -26,7 +26,7 @@ The character header contains information about the character, including current
 
 ## Single Character Mode
 
-By clicking the ≫ icon next to your characters (or turning on or off Single Character Mode in settings) you can enter or exit Single Character Mode. In this mode, only your active character is shown, and the inventory of other characters is shown as if they were all in the vault. Also, armor from other classes are hidden from the vault. This allows you to focus on playing one character and gives more space for items on the screen.
+By clicking the ≪ icon next to your characters (or turning on or off Single Character Mode in settings) you can enter or exit Single Character Mode. In this mode, only your active character is shown, and the inventory of other characters is shown as if they were all in the vault. Also, armor from other classes are hidden from the vault. This allows you to focus on playing one character and gives more space for items on the screen.
 
 ## Item Feed
 
