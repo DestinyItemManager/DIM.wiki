@@ -66,3 +66,7 @@ You have enabled [[Single Character Mode|https://github.com/DestinyItemManager/D
 ## Why can't I see all my armor anymore?
 
 You have collapsed the Armor section in your [[Inventory]]. Click the label that says "Armor (click to expand)" to expand it again.
+
+## If I delete a character will I lose its loadouts?
+
+No - [[Loadouts]] are stored per-class, not per-character. If you create another character of the same class, those loadouts will show up again.
