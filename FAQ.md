@@ -70,3 +70,7 @@ You have collapsed the Armor section in your [[Inventory]]. Click the label that
 ## If I delete a character will I lose its loadouts?
 
 No - [[Loadouts]] are stored per-class, not per-character. If you create another character of the same class, those loadouts will show up again.
+
+## Is there a search term that can show items that can be reacquired as-is from collections?
+
+No - we used to have something like that, but the rules around what can and can't be reacquired proved too complicated to figure out reliably, so we removed the search rather than keep it around but have it be inaccurate.
