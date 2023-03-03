@@ -14,6 +14,7 @@ In Lightfall, Bungie added in-game loadouts which are quick and easy to create a
 * DIM Loadouts can pull items from other characters, while in-game loadouts only pull from the vault. Also, if you don't have enough space to equip a loadout, DIM will [[move other items away|Smart-Moves]], while in-game loadouts will just fail.
 * DIM Loadouts can include unequipped items as well as equipped items, so you can bring along several alternate items to use.
 * DIM Loadouts store mods separately from armor, and remember your [[Loadout Optimizer]] settings, so it's easy to take an old loadout and choose new armor for it by going back to the Optimizer, without having to re-choose your mods or fashion.
+* DIM Loadouts will keep track of what mods you wanted even if you re-spec the Artifact and no longer have access to reduced-cost versions of mods.
 * DIM Loadouts can include a Sparrow, Ship, Emblem, and Ghost.
 * DIM Loadouts can be set to be class-independent, so you use a single loadout (e.g. for weapons or mods) across all characters.
 * DIM Loadouts can be shared with other users via a link.
