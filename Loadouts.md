@@ -2,6 +2,29 @@ DIM allows you to build, save, and apply collections of equipped and unequipped 
 
 Loadouts are saved per-class, not per-character, so your Titan loadouts apply to all your Titans, and if you delete a character your loadouts won't be lost.
 
+## Difference between DIM loadouts and in-game loadouts
+
+In Lightfall, Bungie added in-game loadouts which are quick and easy to create and apply. However, DIM loadouts have additional capabilities:
+
+* You can have as many DIM loadouts as you want, instead of being limited to 10.
+* DIM Loadouts can have freeform names and descriptions, including Destiny Icons and #hashtags that help you find your loadout. In-game loadouts are limited to a preset list of names.
+* DIM Loadouts can be partial - you can specify only weapons, or only armor, or only fashion, or only mods, or any combination thereof. When you apply them, unspecified items will stay equipped (or in the case of mods/fashion, the mods will apply to your current armor). In-game loadouts are all or nothing.
+* When you reshape a weapon, they are lost from any in-game loadouts. DIM remembers the item even after it's reshaped.
+* When you delete a weapon, DIM remembers enough to show you what was there.
+* DIM Loadouts can pull items from other characters, while in-game loadouts only pull from the vault. Also, if you don't have enough space to equip a loadout, DIM will [[Smart-Moves|move other items away]], while in-game loadouts will just fail.
+* DIM Loadouts can include unequipped items as well as equipped items, so you can bring along several alternate items to use.
+* DIM Loadouts store mods separately from armor, and remember your [[Loadout Optimizer]] settings, so it's easy to take an old loadout and choose new armor for it by going back to the Optimizer, without having to re-choose your mods or fashion.
+* DIM Loadouts can include a Sparrow, Ship, Emblem, and Ghost.
+* DIM Loadouts can be set to be class-independent, so you use a single loadout (e.g. for weapons or mods) across all characters.
+* DIM Loadouts can be shared with other users via a link.
+
+You can use in-game loadouts and DIM loadouts together! DIM will show in-game loadouts and let you equip them. You can equip a DIM loadout and then snapshot it to an in-game loadout, or equip an in-game loadout and save it as a DIM Loadout from the Loadouts page. **In the future** we will also have:
+
+* Editing in-game loadout name and icon.
+* Automatic copying of a DIM loadout to an in-game loadout (logged out or in orbit only).
+* Create a DIM Loadout directly from an in-game loadout.
+* Applying an in-game loadout from DIM will make room for the in-game loadout's items so the loadout will apply correctly.
+
 ## Loadouts Page
 
 Go to the Loadouts page from the header or menu, and you'll see all your loadouts, as well as what your current loadout is. You can save your current loadout right away, or start from a blank loadout.
