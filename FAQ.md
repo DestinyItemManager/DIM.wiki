@@ -74,3 +74,7 @@ No - [[Loadouts]] are stored per-class, not per-character. If you create another
 ## Is there a search term that can show items that can be reacquired as-is from collections?
 
 No - we used to have something like that, but the rules around what can and can't be reacquired proved too complicated to figure out reliably, so we removed the search rather than keep it around but have it be inaccurate.
+
+## Can DIM save different configurations for the seasonal artifact as part of loadouts?
+
+No - the Bungie.net API does not provide any way to reset the artifact or unlock mods in it.
