@@ -18,7 +18,7 @@ In Lightfall, Bungie added in-game loadouts which are quick and easy to create a
 * DIM Loadouts can be set to be class-independent, so you use a single loadout (e.g. for weapons or mods) across all characters.
 * DIM Loadouts can be shared with other users via a link.
 
-You can use in-game loadouts and DIM loadouts together! DIM will show in-game loadouts and let you equip them. You can equip a DIM loadout and then snapshot it to an in-game loadout, or equip an in-game loadout and save it as a DIM Loadout from the Loadouts page. **In the future** we will also have:
+You can use in-game loadouts and DIM loadouts together! DIM will show in-game loadouts and let you equip them, though it cannot equip them during activities like you can in-game. You can equip a DIM loadout and then snapshot it to an in-game loadout, or equip an in-game loadout and save it as a DIM Loadout from the Loadouts page. **In the future** we will also have:
 
 * Editing in-game loadout name and icon.
 * Automatic copying of a DIM loadout to an in-game loadout (logged out or in orbit only).
