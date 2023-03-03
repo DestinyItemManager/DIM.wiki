@@ -11,7 +11,7 @@ In Lightfall, Bungie added in-game loadouts which are quick and easy to create a
 * DIM Loadouts can be partial - you can specify only weapons, or only armor, or only fashion, or only mods, or any combination thereof. When you apply them, unspecified items will stay equipped (or in the case of mods/fashion, the mods will apply to your current armor). In-game loadouts are all or nothing.
 * When you reshape a weapon, they are lost from any in-game loadouts. DIM remembers the item even after it's reshaped.
 * When you delete a weapon, DIM remembers enough to show you what was there.
-* DIM Loadouts can pull items from other characters, while in-game loadouts only pull from the vault. Also, if you don't have enough space to equip a loadout, DIM will [[Smart-Moves|move other items away]], while in-game loadouts will just fail.
+* DIM Loadouts can pull items from other characters, while in-game loadouts only pull from the vault. Also, if you don't have enough space to equip a loadout, DIM will [[move other items away|Smart-Moves]], while in-game loadouts will just fail.
 * DIM Loadouts can include unequipped items as well as equipped items, so you can bring along several alternate items to use.
 * DIM Loadouts store mods separately from armor, and remember your [[Loadout Optimizer]] settings, so it's easy to take an old loadout and choose new armor for it by going back to the Optimizer, without having to re-choose your mods or fashion.
 * DIM Loadouts can include a Sparrow, Ship, Emblem, and Ghost.
