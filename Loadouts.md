@@ -26,6 +26,8 @@ You can use in-game loadouts and DIM loadouts together! DIM will show in-game lo
 * Create a DIM Loadout directly from an in-game loadout.
 * Applying an in-game loadout from DIM will make room for the in-game loadout's items so the loadout will apply correctly.
 
+**Note** The Bungie.net API does not provide any way to reset the seasonal artifact or unlock mods in it, so we won't be able to add them to loadouts.
+
 ## Loadouts Page
 
 Go to the Loadouts page from the header or menu, and you'll see all your loadouts, as well as what your current loadout is. You can save your current loadout right away, or start from a blank loadout.
