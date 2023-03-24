@@ -1,4 +1,7 @@
-The Armory screen can be reached by clicking on the title of an item from the [[Item Popup|Item Popups]]. It works on items in your [[Inventory]] and in [[Collections|Records]]. It shows details about the item in general including:
+The Armory screen can be reached by clicking on the title of an item from the [[Item Popup|Item Popups]] or By searching for the name of an item and clicking it's armory entry from the search bar. It works on items in your [[Inventory]] and in [[Collections|Records]]. It shows details about the item in general including:
+
+![image](https://user-images.githubusercontent.com/29002828/227628263-e88d21ee-3459-49e7-b4f6-7f2a723a0100.png)
+
 
 * Where the item comes from, and what season it was introduced.
 * A picture of the item, featuring the currently selected ornament.
