@@ -1,7 +1,7 @@
 The Armory screen can be reached by clicking on the title of an item from the [[Item Popup|Item Popups]] or By searching for the name of an item and clicking it's armory entry from the search bar. Clicking the Item name works on items in your [[Inventory]] and in [[Collections|Records]], searching for the item and selecting the armor entry in the search bar can be done anywhere.
 
-![image](https://user-images.githubusercontent.com/29002828/227628611-98e68bd2-0eb2-4dc5-9f96-0c522025e365.png)
-![image](https://user-images.githubusercontent.com/29002828/227628783-6207a617-f226-4ac1-bd04-f1621ae4b57c.png)
+![image](https://user-images.githubusercontent.com/29002828/227628888-a1edc51f-f46f-41b4-8798-861391b39a2e.png)
+![image](https://user-images.githubusercontent.com/29002828/227629006-1878ddca-3f0a-4d13-8383-5f3e5916c8da.png)
 
  
 
