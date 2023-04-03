@@ -37,6 +37,7 @@ Vendors sell items, and search filters can find them! Use these filters on the V
 | Purpose | Query | Description |
 |---------|-------|-------------|
 | Find good items from vendors | `/* good vendor items */ is:wishlist or basestat:total:>=63` | This finds weapons on your wish list and armor with a high stat total. Pretty useful to see at a glance what Banshee-44, Xûr, or Ada-1 have to offer. |
+| Find shaders | `/* shaders */ "shader" -is:equipment` | Finds all shaders/shader bundles from any vendor. |
   
 ## [Bulk Actions](Item-Search#bulk-actions)
   
@@ -46,7 +47,6 @@ DIM allows you to perform certain actions in bulk: On all items matching a searc
 |---------|-------|-------------|
 | Stash new loot in the vault | `/* clear character */ -is:equipped -is:inloadout is:haspower is:incurrentchar` → Vault | This moves all your items you currently don't have equipped and are not using in a loadout to the vault. |
 | Transfer junk for dismantling | `-is:incurrentchar tag:junk` → Current Character | Assuming you tagged junk items as junk in DIM, this transfers all junk to your current character for easy dismantling. |
-| Remove all artifact mods | `is:armor2.0` → Strip Sockets → Artifact Mods | Some people like to get rid of mods that will soon be deprecated that way. |
 | Remove ornaments from items not in a loadout | `/* remove ornaments */ is:armor2.0 -is:inloadout -is:exotic` → Strip Sockets → Ornaments | This allows you to see what armor set an armor piece that you're not actively using belongs to, instead of being mislead by the ornament. |
 
 ## [Records and Collections](Records)
