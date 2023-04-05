@@ -38,3 +38,7 @@ If you use Chrome and previously installed DIM through that and your shortcut di
 * Navigate to <code>chrome://apps/</code>
 * Right click on <code>Destiny Item Manager</code>
 * Click on <code>Create Shortcuts...</code>
+
+## Are you unable to drag and drop items?
+
+This is usually caused by bad mouse driver software on Windows - try upgrading or uninstalling Logitech G Hub, Razer software, etc.
