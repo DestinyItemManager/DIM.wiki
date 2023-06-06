@@ -48,7 +48,7 @@
 
 ## The Team
 
-DIM is managed by [a team of individuals from the Destiny community](https://github.com/DestinyItemManager/DIM/graphs/contributors). We welcome contributions - start with the [Good First Issue](https://github.com/DestinyItemManager/DIM/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) tag in our issue tracker or [visit our Discord](https://discord.gg/UK2GWC7) if you have an idea.
+DIM is Open Source software by [a team of volunteer contributors from the Destiny community](https://github.com/DestinyItemManager/DIM/graphs/contributors). We welcome new contributions - start with the [Good First Issue](https://github.com/DestinyItemManager/DIM/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) tag in our issue tracker or [visit our Discord](https://discord.gg/UK2GWC7) if you have an idea.
 
 ## Developer Setup
 
