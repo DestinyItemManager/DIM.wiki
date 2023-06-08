@@ -59,13 +59,9 @@ You can also rearrange the priority of stats by dragging and dropping (grab the 
 
 You can also choose "Ignore" in the stat dropdowns (either under Max or Min, it doesn't matter). Choosing "Ignore" for a stat will exclude it from the total tier calculation entirely. This lets you find builds that maximize a subset of stats without being influenced at all by the stats you ignore.
 
-### Lock Element
-
-By default, Loadout Optimizer will recommend you switch the element of your armor to fit whatever mods you have selected. You can override this to prevent changing element, or prevent changing element only if an item is in another loadout.
-
 ### Assume Masterwork
 
-You can choose to have Loadout Optimizer pretend that you have the stat bonus from masterworking (+2 in each stat) for all your items, to allow for fairly comparing them. Don't forget to actually masterwork the items you choose, or you won't get the stats that were shown. Selecting "Legendary" will assume masterworked for legendary items but not exotics.
+You can choose to have Loadout Optimizer pretend that you have the stat bonus from masterworking (+2 in each stat) for all your items, to allow for fairly comparing them. Don't forget to actually masterwork the items you choose, or you won't get the stats that were shown. Selecting "Legendary" will assume masterworked for legendary items but not exotics. DIM will always assume you're willing to upgrade armor to at least energy level 7, since this does not cost end-game materials like Enhancement Prisms or Ascendant Shards.
 
 ### Mods
 
@@ -84,7 +80,7 @@ Finally, you can both lock and exclude specific items. By locking an item, you a
 
 ## Sharing Your Builds
 
-Once you've set up your filters and mods and made a cool build you can now share those settings with your friends using the "Share Build Settings" button at the top of the Optimizer. This will copy a link that you can send to your friends, when they click it, they will be taken into the Optimizer with all your settings applied so they can find their best items for that build. This does not share the exact loadout you built - it's meant for sharing the settings you used to make your build, so they can make their own version of it. For example if you put together some great mod combos that work great with a high-mobility build and a certain exotic, you can share that configuration and someone else can use it.
+Once you've set up your filters and mods and made a cool build, you can save your loadout and use the [[Share Loadouts]] feature to generate a shareable link to your loadout. This does not share the exact loadout you built - it's meant for sharing the settings you used to make your build, so they can make their own version of it. For example if you put together some great mod combos that work great with a high-mobility build and a certain exotic, you can share that configuration and someone else can use it.
 
 ## Further Reading
 
