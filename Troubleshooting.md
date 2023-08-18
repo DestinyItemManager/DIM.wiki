@@ -13,7 +13,7 @@ Sometimes, Bungie needs to bring down the API that DIM and other apps use for a 
 5. If you're getting a "Bungie.net is experiencing difficulties" error, you can try logging out and logging back in.
 4. If you were using [https://app.destinyitemmanager.com/](https://app.destinyitemmanager.com/), try [https://beta.destinyitemmanager.com/](https://beta.destinyitemmanager.com/), or vice versa. If one works and the other doesn't, then that version of DIM might have a bug. [[Let us know!|Feedback]]
 4. Check to make sure you don't have ad-blockers, firewalls, antivirus, parental controls, or network filters in place that could block `destinyitemmanager.com` or `bungie.net`.
-6. If you've installed an extension such as **Clarity**, disable it.
+6. If you've installed an extension such as **Clarity**, disable it. Clarity specifically is known to cause issues with DIM using too many resources, and is discontinued by its authors.
 2. Try force reloading DIM - `Ctrl+F5` on Windows, `Cmd+Shift+R` on Mac. 
 3. Try a different browser (for example, Firefox instead of Chrome or vice versa). If your phone is set to use Samsung Internet, use Chrome instead.
 4. If you installed the app from an app store, try [[installing it|Desktop-and-Mobile-Apps]] from a browser instead.
