@@ -18,7 +18,7 @@ Sometimes, Bungie needs to bring down the API that DIM and other apps use for a 
 3. Try a different browser (for example, Firefox instead of Chrome or vice versa). If your phone is set to use Samsung Internet, use Chrome instead.
 4. If you installed the app from an app store, try [[installing it|Desktop-and-Mobile-Apps]] from a browser instead.
 5. If you're using the iOS app installed from the App Store, try going to Content Restrictions settings and uncheck "Limit adult content" (no, we don't know why)
-3. If DIM still won't load at all, try clearing your cache - make sure to clear it all for destinyitemmanager.com, not just "last 24 hours". In Chrome, you can visit <code>chrome://settings/siteData?searchSubpage=destinyitemmanager.com</code> and click the trash can next to the version of DIM you want to clear. **WARNING: If you didn't have [[DIM Sync]] enabled, you will lose all your data when you clear cache! Make sure you have a backup!**
+3. If DIM still won't load at all, try clearing your site data (cookies, cache, storage) - make sure to clear it all for destinyitemmanager.com, not just "last 24 hours". In Chrome, you can visit <code>chrome://settings/siteData?searchSubpage=destinyitemmanager.com</code> and click the trash can next to the version of DIM you want to clear. **WARNING: If you didn't have [[DIM Sync]] enabled, you will lose all your data when you clear site data! Make sure you have a backup!**
 
 If you're still having problems after trying all these, [[contact us for help|Feedback]]. A bug report with details is the most helpful.
 
