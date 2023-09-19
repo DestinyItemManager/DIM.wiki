@@ -8,7 +8,7 @@ If you're still having trouble or want to talk through a problem, join our [Disc
 
 ## Have an idea?
 
-Have a great idea for DIM, or a suggestion for something that could be improved? First, check out our list of [[Frequently requested features|Frequently-Requested-Features]]. Then, head over to our [Discord][1] to workshop the idea a bit with other DIM users, or [file a feature request in our GitHub](https://github.com/DestinyItemManager/DIM/issues/new?assignees=&labels=Enhancement&projects=&template=feature_request.yml) file a feature request in our GitHub]. Keep in mind that DIM is used by many people, and it's developed by a small team of volunteers - we have to balance the feature requests with what we're willing to build and maintain.
+Have a great idea for DIM, or a suggestion for something that could be improved? First, check out our list of [[Frequently requested features|Frequently-Requested-Features]]. Then, head over to our [Discord][1] to workshop the idea a bit with other DIM users, or [file a feature request in our GitHub](https://github.com/DestinyItemManager/DIM/issues/new?assignees=&labels=Enhancement&projects=&template=feature_request.yml). Keep in mind that DIM is used by many people, and it's developed by a small team of volunteers - we have to balance the feature requests with what we're willing to build and maintain.
 
 ## Just want to send feedback?
 
