@@ -68,3 +68,13 @@ In the Bungie 30th Anniversary DLC patch, 3rd party apps were given the ability 
 * Name the loadout in the panel, add items, and save.
 
 <img width="335" alt="Screen Shot 2022-06-10 at 6 46 08 PM" src="https://user-images.githubusercontent.com/313208/173167989-6fd71c63-6e93-496a-ae6d-efb136b54459.png">
+
+# Organizing Loadouts
+
+Loadouts can be sorted either by the last time they were edited, or by their name. You can give your loadouts expressive names - including with Destiny symbols by clicking the shield icon on the name input, or typing `:` to get the symbol autocomplete. 
+
+![image](https://github.com/DestinyItemManager/DIM/assets/313208/1855b45b-a428-4a0e-8745-168183781ab4)
+
+If you add hashtags (strings starting with `#` to your loadout name *or description*, DIM will show quick filter pills for finding all the loadouts that match a hashtag:
+
+<img width="315" alt="Screenshot_2023-10-04_at_9 34 49_AM" src="https://github.com/DestinyItemManager/DIM/assets/313208/f2ad3075-4de4-4914-a36b-d9aacda202e1">
