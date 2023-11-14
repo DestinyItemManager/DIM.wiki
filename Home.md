@@ -27,6 +27,7 @@
 * [[Smart Moves]]
 * [[Item Search]]
 * [[Loadouts]]
+* [[Loadout Analysis]]
 * [[Desktop and Mobile Apps]]
 * [[Tags and Notes]]
 * [[Wish Lists]]
