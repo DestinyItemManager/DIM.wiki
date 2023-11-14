@@ -33,6 +33,7 @@ Loadout Analysis will automatically run Loadout Optimizer in the background to f
 
 Comparable means:
 
+* Same subclass configuration
 * Same exotic choice (background optimization will not happen if the loadout is affected by "Wrong Exotic")
 * Same stat mod setting (if the loadout has general stat mods, background optimization is allowed to automatically pick stat mods).
 * Same activity and slot-specific mods (background optimization will not happen if there are "Unassigned Mods").
