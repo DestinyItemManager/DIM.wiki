@@ -1,4 +1,4 @@
-DIM allows you to build, save, and apply collections of equipped and unequipped items, mods, and subclass configuration in a Loadouts. You can quickly create a loadout from the Loadouts tab or the [[Character Header|Inventory#Character Header]]. For advanced armor loadouts, visit the [[Loadout Optimizer]] page. 
+DIM allows you to build, save, and apply collections of equipped and unequipped items, mods, and subclass configuration in a Loadouts. You can quickly create a loadout from the Loadouts tab or the [[Character Header|Inventory#Character Header]]. For advanced armor loadouts, visit the [[Loadout Optimizer]] page. DIM will automatically [[analyze your loadouts|Loadout Analysis]] for problems and possible improvements.
 
 Loadouts are saved per-class, not per-character, so your Titan loadouts apply to all your Titans, and if you delete a character your loadouts won't be lost.
 
