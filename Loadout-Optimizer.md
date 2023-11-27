@@ -1,7 +1,4 @@
-Click to view a tutorial on YouTube:<br/>
-[![](http://img.youtube.com/vi/IEN8Bnehlx4/0.jpg)](http://www.youtube.com/watch?v=IEN8Bnehlx4 "Video Title")
-
-<img width="575" alt="Screen Shot 2022-06-10 at 6 32 28 PM" src="https://user-images.githubusercontent.com/313208/173167606-d95f503d-9931-4cd9-ac3d-5da75ac2cb18.png">
+![newOptimizer](https://github.com/DestinyItemManager/DIM/assets/29002828/943db2b7-fee5-4a6f-ad4c-a52defd42447)
 
 DIM's Loadout Optimizer is a power tool designed to help you pick out the perfect set of armor for a particular goal. It helps you maximize stats while taking into account the mods and perks you want to use. Loadout Optimizer can be used to optimize your loadout for specific mods, or to maximize specific stats, or both at once!
 
@@ -53,11 +50,11 @@ Some good example searches are `not:exotic` to exclude all exotic armor, `tag:fa
 
 ### Stat Filters
 
-You can limit the tier range of stats using the stat filters. Each stat can have a minimum or maximum tier. Play with these to try hit the mix you're looking for - for example, a Hunter build might be looking for the highest Mobility possible, so you can set the minimum Mobility to weed out builds you don't want.
+You can limit the tier range of stats using the stat filters. Each stat you select represents the minimum DIM will try to hit for that stat. 
 
 You can also rearrange the priority of stats by dragging and dropping (grab the ∥ symbol or the stat name) the stats. This changes the order that stat mixes of the same total tier get displayed. So if you drag Mobility to the top, then amongst all your T26 builds, the ones with the highest Mobility will be shown first.
 
-You can also choose "Ignore" in the stat dropdowns (either under Max or Min, it doesn't matter). Choosing "Ignore" for a stat will exclude it from the total tier calculation entirely. This lets you find builds that maximize a subset of stats without being influenced at all by the stats you ignore.
+You can also check or uncheck the checkbox in the stat selectors. Unchecking for a stat will exclude it from the total tier calculation entirely. This lets you find builds that maximize a subset of stats without being influenced at all by the stats you ignore.
 
 ### Assume Masterwork
 
