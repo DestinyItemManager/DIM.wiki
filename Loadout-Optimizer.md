@@ -1,4 +1,4 @@
-![newOptimizer](https://github.com/DestinyItemManager/DIM/assets/29002828/943db2b7-fee5-4a6f-ad4c-a52defd42447)
+![newOptimizer](https://user-images.githubusercontent.com/29002828/285975402-943db2b7-fee5-4a6f-ad4c-a52defd42447.png)
 
 DIM's Loadout Optimizer is a power tool designed to help you pick out the perfect set of armor for a particular goal. It helps you maximize stats while taking into account the mods and perks you want to use. Loadout Optimizer can be used to optimize your loadout for specific mods, or to maximize specific stats, or both at once!
 
