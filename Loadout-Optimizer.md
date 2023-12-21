@@ -5,10 +5,10 @@ DIM's Loadout Optimizer is a power tool designed to help you pick out the perfec
 ## Quick Start
 Here's how to use the Loadout Optimizer to get the best build:
 
-* Drag the stats on the left into the order you care about
-* In the drop-downs beside each stat, select "Ignore" for any stats you don't care about at all.
-* Select the mods you want to use. Don't try to do stat math in your head, just lock all the mods you plan to use.
+* Drag the stats on the left into the order you care about.
+* Uncheck for any stats you don't want to have optimized. You'll still get points in those stats, but the optimizer won't put a point in unchecked stats if it could put that point in a checked stat.
 * Select the exotic you want to use, if any.
+* Select the mods you want to use. Don't try to do stat math in your head, just add all the mods you plan to use.
 * Select your Subclass details, this adds (or subtracts) the stats added by aspects and fragments.
 * Further refine using the search field.
 
