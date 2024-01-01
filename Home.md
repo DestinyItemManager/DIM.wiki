@@ -24,26 +24,39 @@
 * [[Settings]]
 
 ### Features
-* [[Smart Moves]]
+
+#### Organizing and comparing items
+
 * [[Item Search]]
-* [[Loadouts]]
-* [[Loadout Analysis]]
-* [[Desktop and Mobile Apps]]
 * [[Tags and Notes]]
+* [[Item Feed]]
 * [[Wish Lists]]
 * [[Item Popups]]
 * [[Community Insights]]
 * [[Armory]]
 * [[Compare]]
 * [[Infusion Fuel Finder]]
-* [[DIM Sync]]
+* [[Custom Stat Total]]
 * [[Spreadsheets]]
 * [[New Items]]
-* [[Item Feed]]
+
+#### Moving items
+
+* [[Smart Moves]]
 * [[Farming Mode]]
-* [[Accounts and Login]]
+
+#### Loadouts
+
+* [[Loadouts]]
+* [[Loadout Analysis]]
+* [[Share Loadouts]]
 * [[Randomize Loadout]]
-* [[Custom Stat Total]]
+
+#### DIM App Features
+
+* [[Desktop and Mobile Apps]]
+* [[DIM Sync]]
+* [[Accounts and Login]]
 * [[Auto Refresh]]
 * [[Elgato Stream Deck Integration]]
 
