@@ -4,7 +4,7 @@ Many of the things we plan on doing in DIM are already listed in our [issues pag
 
 Folks often ask for more [[tag values|Tags and Notes]] (for example, "PvP" and "PvE"). We've chosen the tag values we support based on a workflow of organizing your gear and identifying what to keep and what to get rid of, not what each item is best at. Adding many more tags would make tagging unwieldy and mixes purposes - we'd need to support multiple tags per item to express things like "this is PvP but also junk". Instead, use notes (with `notes:` search) or loadouts (with `is:inloadout` search) to record this kind of information. Additionally, a `#` in notes adds a little flair and will autocomplete searches for you, so try adding notes of `#pve` or `#pvp` on your items and see how it works. For wish lists, searches like `wishlistnotes:pvp` can help.
 
-# Custom groupings within the vault
+# Custom groupings or folders within the vault
 
 We've seen a lot of proposals for ways of subdividing the vault, often manually, into smaller groupings. These are always awkward. We won't be adding anything that relies on extensive manual effort to organize these things. Instead, use our sorting and grouping options along with tags to impose order on your vault.
 
