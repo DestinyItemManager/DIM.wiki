@@ -43,7 +43,7 @@ In the Bungie 30th Anniversary DLC patch, 3rd-party apps were given the ability 
 
 ##  Will DIM be able to pick up bounties? 
 
-[We will not have this capability, nor can we change mods that have insertion costs. These great features are exclusive to Destiny Companion App.](https://twitter.com/ThisIsDIM/status/1334608533132816387)
+We will not have this capability, nor can we change mods that have insertion costs. These great features are exclusive to Destiny Companion App.
 
 ##  Why do other items sometimes move when I transfer items in DIM?
 
@@ -63,9 +63,9 @@ Did new Destiny content just get released? It takes human effort to evaluate the
 
 You have enabled [[Single Character Mode|https://github.com/DestinyItemManager/DIM/wiki/Inventory#single-character-mode]] by clicking on the double arrows in the header or by enabling "Single Character Mode" in settings. Disable this to see the rest of your characters.
 
-## Why can't I see all my armor anymore?
+## Why can't I see all my armor (or weapons) anymore?
 
-You have collapsed the Armor section in your [[Inventory]]. Click the label that says "Armor (click to expand)" to expand it again.
+You have collapsed the Armor (or Weapons) section in your [[Inventory]]. Click the label that says "Armor (click to expand)" to expand it again.
 
 ## If I delete a character will I lose its loadouts?
 
