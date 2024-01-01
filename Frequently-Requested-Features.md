@@ -6,11 +6,7 @@ Folks often ask for more [[tag values|Tags and Notes]] (for example, "PvP" and "
 
 # Custom groupings within the vault
 
-We've seen a lot of proposals for ways of subdividing the vault, often manually, into smaller groupings. These are always awkward. We won't be adding anything that relies on extensive manual effort to organize these things. Instead, use our sorting options along with tags to impose order on your vault.
-
-# Separate weapon types when sorting by type
-
-Similar to the previous proposal, we hear a lot of people asking for separators between weapon types in the same way we separate armor by class. We've tried this and it takes up a lot of space and looks awful!
+We've seen a lot of proposals for ways of subdividing the vault, often manually, into smaller groupings. These are always awkward. We won't be adding anything that relies on extensive manual effort to organize these things. Instead, use our sorting and grouping options along with tags to impose order on your vault.
 
 # Add something to the inventory item sort options
 
