@@ -13,20 +13,9 @@
 * [[Frequently Asked Questions (FAQ)|FAQ]]
 * [[Frequently Requested Features]]
 
-### Pages
+### Organizing and comparing items
 
-* [[Inventory]]
-* [[Progress]]
-* [[Vendors]]
-* [[Records]]
-* [[Loadout Optimizer]]
-* [[Organizer]]
-* [[Settings]]
-
-### Features
-
-#### Organizing and comparing items
-
+* [[Inventory Screen|Inventory]]
 * [[Item Search]]
 * [[Tags and Notes]]
 * [[Item Feed]]
@@ -34,26 +23,35 @@
 * [[Item Popups]]
 * [[Community Insights]]
 * [[Armory]]
+* [[Organizer]]
 * [[Compare]]
 * [[Infusion Fuel Finder]]
 * [[Custom Stat Total]]
 * [[Spreadsheets]]
 * [[New Items]]
 
-#### Moving items
+### Moving items
 
 * [[Smart Moves]]
 * [[Farming Mode]]
 
-#### Loadouts
+### Loadouts
 
 * [[Loadouts]]
+* [[Loadout Optimizer]]
 * [[Loadout Analysis]]
 * [[Share Loadouts]]
 * [[Randomize Loadout]]
 
-#### DIM App Features
+### Other features
 
+* [[Progress Screen|Progress]] (Bounties, Quests, and Ranks)
+* [[Vendors Screen|Vendors]]
+* [[Records Screen|Records]] (Triumphs & Collections)
+
+### DIM App Features
+
+* [[Settings]]
 * [[Desktop and Mobile Apps]]
 * [[DIM Sync]]
 * [[Accounts and Login]]
