@@ -17,7 +17,7 @@ In Lightfall, Bungie added in-game loadouts which are quick and easy to create a
 * DIM Loadouts will keep track of what mods you wanted even if you re-spec the Artifact and no longer have access to reduced-cost versions of mods.
 * DIM Loadouts can include a Sparrow, Ship, Emblem, and Ghost.
 * DIM Loadouts can be set to be class-independent, so you use a single loadout (e.g. for weapons or mods) across all characters.
-* DIM Loadouts can be shared with other users via a link.
+* DIM Loadouts [[can be shared|Share Loadouts]] with other users via a link.
 
 You can use in-game loadouts and DIM loadouts together! DIM will show in-game loadouts and let you equip them, though it cannot equip them during activities like you can in-game. You can use DIM to:
 
