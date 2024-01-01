@@ -7,3 +7,9 @@ Here are some things to keep in mind with shared loadouts:
 * Items are unique to your account. Sharing items in a loadout gives the recipient an idea of what you had, but they'll need to pick their own copies of each item. For weapons, they can click on each weapon to choose their own version. For armor, the best bet is to save Loadout Optimizer parameters with your loadout and let them use [[Loadout Optimizer]] to choose a set of armor that can slot all the mods you've chosen and fits the stats you like.
 * If the recipient of the loadout doesn't have some of the mods you added to the loadout (or ornaments, or shaders) they'll be greyed out and will be ignored when applying the loadout.
 * If the loadout doesn't appear when you open it in DIM, make sure DIM is up to date first, then try again.
+
+## Places to find shared loadouts
+
+* [Builders.gg's DIM Builds](https://builders.gg/destiny/dim-builds)
+* [DIM Discord #loadout-share channel](https://discord.com/channels/316217202766512130/1049773455811301457)
+* Linked from YouTube videos, Reddit posts, etc.
