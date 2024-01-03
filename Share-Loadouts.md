@@ -11,5 +11,6 @@ Here are some things to keep in mind with shared loadouts:
 ## Places to find shared loadouts
 
 * [Builders.gg's DIM Builds](https://builders.gg/destiny/dim-builds)
+* [Builders.gg's YouTube Builds](https://builders.gg/destiny/dim-builds/youtube)
 * [DIM Discord #loadout-share channel](https://discord.com/channels/316217202766512130/1049773455811301457)
 * Linked from YouTube videos, Reddit posts, etc.
