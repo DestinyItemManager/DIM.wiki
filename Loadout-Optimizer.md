@@ -45,7 +45,7 @@ You can choose to have Loadout Optimizer pretend that you have the stat bonus fr
 
 ## Mods
 
-Great loadouts require a good choice of mods. By default, Loadout Optimizer ignores all the mods that are already on your items. You can choose the mods you want by clicking "Select Mods" and choosing the mods you want. When you choose a mod, that mod's stat bonuses are applied to the armor pieces it goes on, and armor is automatically filtered to match the mod slot and element that are required to slot that mod. If you save a loadout from Loadout Optimizer, these mods will be applied when you apply the loadout (see [[Mods in Loadouts]]).
+Great loadouts require a good choice of mods. By default, Loadout Optimizer ignores all the mods that are already on your items. You can choose the mods you want by clicking "Select Mods" and choosing the mods you want. When you choose a mod, that mod's stat bonuses are applied to the armor pieces it goes on, and armor is automatically filtered to match the mod slot and element that are required to slot that mod. If you save a loadout from Loadout Optimizer, these mods will be applied when you apply the loadout. See [[Mods in Loadouts]] for more information. Keep in mind that DIM stores mod information separate from armor, and will assign mods to armor only when you apply the loadout - make sure to include all the mods you want in your loadout so DIM knows how to assign them!
 
 ## Exotics
 
