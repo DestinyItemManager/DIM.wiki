@@ -47,3 +47,7 @@ If you use Chrome and previously installed DIM through that and your shortcut di
 ## Are you unable to drag and drop items?
 
 This is usually caused by bad mouse driver software on Windows - try upgrading or uninstalling Logitech G Hub, Razer software, etc.
+
+## Are you using a Samsung device and everything looks dark even though you don't have a dark theme selected?
+
+You are using Samsung Internet as your browser, and have enabled their auto dark mode which changes all websites. Try turning that off, or using Chrome/Firefox as your browser.
