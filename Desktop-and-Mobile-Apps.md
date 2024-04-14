@@ -12,7 +12,9 @@ In the browser's address bar, click the "+" icon and select "Install". Or, open 
 
 ## Android
 
-DIM can be [installed directly from the Google Play app store](https://play.google.com/store/apps/details?id=com.destinyitemmanager.app&hl=en_US&gl=US). Or, if you already have the website open, in the browser hamburger/3 dots menu, select "Add to Home Screen".  Or, open DIM's menu and select "Install DIM". It's all the same!
+DIM can be [installed directly from the Google Play app store](https://play.google.com/store/apps/details?id=com.destinyitemmanager.app&hl=en_US&gl=US). Or, if you already have the website open in Chrome, in the browser hamburger/3 dots menu, select "Add to Home Screen".  Or, open DIM's menu and select "Install DIM". It's all the same!
+
+Note: Make sure you're not opening DIM in Samsung Internet (the Play Store version will use Samsung Internet if that's your default browser!). Samsung Internet can cause issues with DIM, such as making all the images dark.
 
 <img src="https://user-images.githubusercontent.com/313208/173168228-4c12675e-3d08-4900-bd50-03af8e57eace.png" width="250">
 <img src="https://user-images.githubusercontent.com/313208/173168287-beb7cb6a-2ac0-4b84-867e-929039f4dabe.png" width="250">
