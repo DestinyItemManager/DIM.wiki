@@ -50,4 +50,12 @@ This is usually caused by bad mouse driver software on Windows - try upgrading o
 
 ## Are you using a Samsung device and everything looks dark even though you don't have a dark theme selected?
 
-You are using Samsung Internet as your browser, and have enabled their auto dark mode which changes all websites. Try turning that off, or using Chrome/Firefox as your browser.
+<img src="https://github.com/DestinyItemManager/DIM/assets/313208/184733b4-3932-489b-b229-1d4a115b1bcd.png" width="160" />
+
+You are using **Samsung Internet** as your browser, and have enabled their auto dark mode which changes all websites. You can:
+
+1. Switch your system browser to Chrome.
+2. Use Chrome to [[install the PWA version of DIM|Desktop and Mobile Apps] instead of using the version from Google Play.
+3. Turn off Samsung Internet's Dark Mode:
+
+<img src="https://github.com/DestinyItemManager/DIM/assets/313208/96cb26b8-f599-4610-8cb6-97b7c88a2510" width="160" />
