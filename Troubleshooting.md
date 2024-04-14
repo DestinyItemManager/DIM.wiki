@@ -58,4 +58,4 @@ You are using **Samsung Internet** as your browser, and have enabled their auto 
 2. Use Chrome to [[install the PWA version of DIM|Desktop and Mobile Apps] instead of using the version from Google Play.
 3. Turn off Samsung Internet's Dark Mode:
 
-<img src="https://github.com/DestinyItemManager/DIM/assets/313208/96cb26b8-f599-4610-8cb6-97b7c88a2510" width="160" />
+<img src="https://github.com/DestinyItemManager/DIM/assets/313208/96cb26b8-f599-4610-8cb6-97b7c88a2510" width="320" />
