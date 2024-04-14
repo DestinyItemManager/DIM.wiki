@@ -56,6 +56,7 @@
 * [[DIM Sync]]
 * [[Accounts and Login]]
 * [[Auto Refresh]]
+* [[Keyboard Shortcuts]]
 * [[Elgato Stream Deck Integration]]
 
 ## The Team
