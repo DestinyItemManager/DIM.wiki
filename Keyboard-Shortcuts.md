@@ -1,7 +1,7 @@
 DIM has many keyboard shortcuts to make it easier to perform common actions. You can always hit `?` to see all the currently available shortcuts. Here's a list of *some* of them (this may not be up to date):
 
 * `?`: Show all keyboard shortcuts
-* `F`: Start a search
+* `F`: Start a [[search]]
 * `⇧ F` (Shift-F): Start a fresh search
 * `M`: Toggle menu
 * `R`: Refresh inventory
