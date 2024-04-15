@@ -6,7 +6,7 @@ DIM has many keyboard shortcuts to make it easier to perform common actions. You
 * `M`: Toggle menu
 * `R`: Refresh inventory
 
-When an [[Item Popup]] is up, or for selected items in [[Organizer]]:
+In [[Item Popups]], or for selected items in [[Organizer]]:
 
 * `A`: Show [[Armory]] for an item
 * `C`: [[Compare]] Items
