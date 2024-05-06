@@ -2,11 +2,10 @@ The maintainers of DIM can't test on every browser, especially old versions or n
 
 Supported browsers are:
 
-* Mobile Safari for iOS 14.5 and newer.
-* Chrome 85 and newer, and browsers based on Chrome 85+.
-* The latest two released versions of Firefox and Firefox ESR, including mobile versions.
+* Mobile Safari for iOS 16 and newer.
+* Chrome 109 and newer, and browsers based on Chrome 109+. This includes Edge, Vivaldi, Brave, etc.
+* The latest two released versions of Firefox, and Firefox ESR, including mobile versions.
 * The latest two released versions of Safari for macOS.
-* The latest two released versions of Edge for Windows.
 * The latest two released versions of Opera for Desktop.
 
 Unreleased versions of browsers won't show the deprecation warning (for example, Chrome Canary), but they are not supported officially until they're released. Often these browsers have bugs that are fixed before they get released, so we won't spend time chasing them down - if you see a bug in these browsers, please report it to the browser vendor, not us.
