@@ -3,11 +3,10 @@ Adding tags or notes to items is a great way to organize and keep track of them.
 ## Tags
 
 Tags are a built in system to categorize your gear. There are five tags, and they are not editable. Only one tag can be assigned to each piece of gear.  
+
 When DIM performs _[[Smart Moves]]_ to make room for a user-requested item move, tags affect which items DIM chooses to move.
 
-After applying tags, you can use the [[Item Search]] `tag:<tag name>` or `is:tagged`
-
-Use any of the same methods for adding notes, but tag the item with "Clear" or "None" to remove a tag from an item.
+After applying tags, you can use the [[Item Search]] `tag:<tag name>` or `is:tagged`.
 
 ### Types
 `Favorite` and `Keep` - Items you want to keep and use. Having one of these tags will tie-break some searches such as `is:dupelower`.  
