@@ -4,7 +4,8 @@ Adding tags or notes to items is a great way to organize and keep track of them.
 
 Tags are a built in system to categorize your gear. There are five tags, and they are not editable. Only one tag can be assigned to each piece of gear.  
 
-When DIM performs _[[Smart Moves]]_ to make room for a user-requested item move, tags affect which items DIM chooses to move.
+When DIM performs _[[Smart Moves]]_ to make room for a user-requested item move, tags affect which items DIM chooses to move.  
+DIM offers a "Sync item lock state with tag" option on the Settings page, which ensures `Favorite`/`Keep`/`Archive` items stay locked.
 
 After applying tags, you can use the [[Item Search]] `tag:<tag name>` or `is:tagged`.
 
