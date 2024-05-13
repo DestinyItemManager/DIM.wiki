@@ -47,6 +47,12 @@ If you use Chrome and previously installed DIM through that and your shortcut di
 
 This is usually caused by bad mouse driver software on Windows - try upgrading or uninstalling Logitech G Hub, Razer software, etc.
 
+## Why are random pictures showing up in place of item icons?
+
+<img src="https://github.com/DestinyItemManager/DIM/assets/313208/47f3f4cf-8f60-4335-8c63-cc03ba905b44" width="240" />
+
+This is a bug in Google Chrome (and Chrome-based browsers like Edge) that only occurs on Windows. You will need to clear your cache to fix it. Note that the Windows Store version of DIM is running in Microsoft Edge, so you'll need to clear the cache there.
+
 ## Are you using a Samsung device and everything looks dark even though you don't have a dark theme selected?
 
 <img src="https://github.com/DestinyItemManager/DIM/assets/313208/184733b4-3932-489b-b229-1d4a115b1bcd.png" width="160" />
