@@ -8,6 +8,10 @@ Here are some things to keep in mind with shared loadouts:
 * If the recipient of the loadout doesn't have some of the mods you added to the loadout (or ornaments, or shaders) they'll be greyed out and will be ignored when applying the loadout.
 * If the loadout doesn't appear when you open it in DIM, make sure DIM is up to date first, then try again.
 
+Shared loadouts are completely separate from your saved loadouts - if you delete or update your loadout, the shared version isn't affected.
+
+**Note:** If a loadout share link has never been visited by anybody in one week, we will delete it. This is to clean up loadout shares that we created but nobody decided to actually share. Once a shared loadout has gotten one visit, it won't ever be deleted.
+
 ## Places to find shared loadouts
 
 * [Builders.gg's DIM Builds](https://builders.gg/destiny/dim-builds)
