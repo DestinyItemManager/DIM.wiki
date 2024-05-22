@@ -18,8 +18,7 @@ Sometimes, Bungie needs to bring down the API that DIM and other apps use for a 
 4. If you installed the app from an app store, try [[installing it|Desktop-and-Mobile-Apps]] from a browser instead.
 6. Try restarting your computer (really!)
 3. If DIM still won't load at all, try clearing your site data (cookies, cache, storage):
-    1. Visit [DIM Data Nuke (app)](https://app.destinyitemmanager.com/nuke.php) or [DIM Data Nuke (beta)](https://beta.destinyitemmanager.com/nuke.php) to clear all your data. This does not work on Safari!
-    2. If you want to clear data manually, make sure to clear it all for destinyitemmanager.com, not just "last 24 hours". In Chrome, you can visit <code>chrome://settings/siteData?searchSubpage=destinyitemmanager.com</code> and click the trash can next to the version of DIM you want to clear. **WARNING: If you didn't have [[DIM Sync]] enabled, you will lose all your data when you clear site data! Make sure you have a backup!**
+    1. Visit [DIM Data Nuke (app)](https://app.destinyitemmanager.com/nuke.php) or [DIM Data Nuke (beta)](https://beta.destinyitemmanager.com/nuke.php) to clear all your data. This does not work on Safari! **WARNING: If you didn't have [[DIM Sync]] enabled, you will lose all your data when you clear site data! Make sure you have a backup!**
 
 If you're still having problems after trying all these, [[contact us for help|Feedback]]. A bug report with details is the most helpful.
 
