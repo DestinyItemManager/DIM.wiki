@@ -30,7 +30,7 @@ Once you have items selected by a search, you can apply bulk operations to them 
 ### Strip Sockets
 
 The "Strip Sockets" bulk action opens a menu that allows you to bulk-empty item sockets (Shaders, Ornaments, Mods). Select targeted items with a search first, click the three dots in the search bar, choose which sockets to empty in your items, and hit "Strip [X] Sockets".
-For example, you can search for `is:armor2.0` and choose to remove all seasonal armor mods, or `is:armor2.0 -is:inloadout` and choose to remove all fashion (ornaments and/or shaders) from armor not currently used in any loadout.
+For example, you can search for `is:armor2.0` and choose to remove all seasonal armor mods, or `is:armor2.0 -is:inloadout` and choose to remove all fashion (ornaments and/or shaders) from armor not currently used in any loadout. This can be especially helpful if you want to reset all your items by removing all mods before a season change.
 
 ## Moving Items
 Click on any of the character tiles (or the vault tile) and select "Transfer search..." to move all items matching that search to that location.
