@@ -20,6 +20,7 @@
 * [[Tags and Notes]]
 * [[Item Feed]]
 * [[Wish Lists]]
+* [[Creating Wish Lists]]
 * [[Item Popups]]
 * [[Community Insights]]
 * [[Armory]]
