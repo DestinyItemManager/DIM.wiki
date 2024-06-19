@@ -26,7 +26,7 @@ If you're still having problems after trying all these, [[contact us for help|Fe
 
 During some deployments or after patches/releases, Bungie doesn't completely bring down the API, but do bring parts of it (weapon perks being a common one) offline for a time. This (and some other quirky behavior for a while post-deployment) is expected and will fix itself after some time.
 
-## Are you getting an "Aw, Snap" error?
+## Are you getting an "Aw, Snap" error (a folder with a sad face on it)?
 
 These errors are shown when Chrome runs out of memory. We're working on making improvements to improve performance and cut down on the amount of memory that you need to run DIM, but we can unfortunately only do so much. Also keep in mind that underpowered Android phones likely won't be able to run DIM at all - basically anything with less than 4GB of RAM, such as the Moto G Play.
 
