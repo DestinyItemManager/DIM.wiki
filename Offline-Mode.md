@@ -10,3 +10,5 @@ Some things won't work while you're offline:
 1. You won't be able to see changes to your inventory or DIM sync data that you've made on other devices.
 2. You cannot move items or change sockets on items (change perks, insert mods) while offline.
 3. You cannot equip loadouts while offline.
+
+Lastly, DIM can fail to work when Bungie.net is not entirely down, but instead is responding to requests in some broken way. DIM is designed to handle Bungie.net's regular maintenance periods, but sometimes Bungie.net is broken in some interesting new way that DIM's code cannot anticipate, which means it doesn't fall back to offline mode. These situations are generally rare, and it's tough for the DIM team to predict them, or handle them afterwards since once Bungie.net is back, there are often no good records of the weird behavior during the outage.
