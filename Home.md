@@ -58,6 +58,7 @@
 * [[Accounts and Login]]
 * [[Auto Refresh]]
 * [[Keyboard Shortcuts]]
+* [[Offline Mode]]
 * [[Elgato Stream Deck Integration]]
 
 ## The Team
