@@ -5,7 +5,7 @@ Once you have logged in, you should stay logged in as long as you use DIM once a
 ## Asking Permission
 If you ever used Google to log into a website, you'll be familiar with the following steps. The first time you use Destiny Item Manager, you will be redirected to Bungie.net to give DIM permission to access your data. You will see a view like this:
 
-![Bungie net_login_screen](https://user-images.githubusercontent.com/313208/173168941-f359068a-67a8-44ff-b9f6-be1c836008b6.png)
+<img width="400" src="https://user-images.githubusercontent.com/313208/173168941-f359068a-67a8-44ff-b9f6-be1c836008b6.png">
 
 You will see an application name, your user name, and the specific abilities that the application is requesting. If you approve DIM to access your information, you'll be redirected back to Destiny Item Manager. At that point, you're ready to go!
 
