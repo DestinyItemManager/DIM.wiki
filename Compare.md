@@ -10,7 +10,10 @@ The Compare menu uses a coloring gradient to compare stat values. Colors closer 
 
 The item you opened Compare from is highlighted with a gold title.
 
+You can click the stat names in the left hand panel to sort your compared items by that stat.
+
 You can click the "Open in [[Organizer]]" button to open the same items in the Organizer, which has more columns and sorting options.
+
 
 ## Opening the comparison panel
 
