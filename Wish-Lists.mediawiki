@@ -12,7 +12,7 @@ If you want to DIM to use a premade list and have it subscribe to any updates ma
 If you choose to use an external source, that selection will override any file list you may have chosen to use (and vice versa). Clicking "clear wish lists" will clear both the file and external source.
 
 == Using multiple premade lists ==
-You can add multiple URLs in settings if you'd like to only track a subset of voltron. It may also be useful if you'd like to use voltron.txt as a base and want to add a handful of items, but don't want to constantly rebuild your list if voltron is updated. note: you can only have multiple lists if they are hosted, Uploading a file only allows a single file to be used. 
+You can add multiple URLs in settings if you'd like to only track a subset of voltron. It may also be useful if you'd like to use voltron.txt as a base and want to add a handful of items, but don't want to constantly rebuild your list if voltron is updated. Please note: you can only have multiple lists if they are hosted, Uploading a file only allows a single file to be used. 
 
 For example, pasting the following (new lines + spaces are trimmed) will just give you PvP rolls by PandaPaxxy.
 
