@@ -2,8 +2,8 @@ The maintainers of DIM can't test on every browser, especially old versions or n
 
 Supported browsers are:
 
-* Mobile Safari for iOS 16 and newer.
-* Chrome 109 and newer, and browsers based on Chrome 109+. This includes Edge, Vivaldi, Brave, etc.
+* Mobile Safari for iOS 16.4 and newer.
+* Chrome 126 and newer, and browsers based on Chrome 126+. This includes Edge, Vivaldi, Brave, etc.
 * The latest two released versions of Firefox, and Firefox ESR, including mobile versions.
 * The latest two released versions of Safari for macOS.
 * The latest two released versions of Opera for Desktop.
