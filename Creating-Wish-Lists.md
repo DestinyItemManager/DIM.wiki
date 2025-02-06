@@ -85,3 +85,5 @@ For expert mode rolls, we've also added "trash lists", a way to say that particu
 This would find an item with the manifest hash of 1234, put notes on it, but also mark it as undesirable (it'll give it a thumbs down in the inventory-level view), and you can search for `is:trashlist` to find it. For these rolls, perks are optional - you may want to say that, for example, all `Ten Paces` are trash.
 
 You should also be able to mark some `Ten Paces` as wish list and others as trash list; put the specific wish list versions at the top of your file and the generic versions at the bottom; the first roll we come across that matches will be the one we apply.
+
+Note that you cannot combine Trash Lists and the wildcard item ID (-69420).
