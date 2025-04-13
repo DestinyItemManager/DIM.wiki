@@ -14,6 +14,7 @@ You can click the stat names in the left hand panel to sort your compared items 
 
 You can click the "Open in [[Organizer]]" button to open the same items in the Organizer, which has more columns and sorting options.
 
+Each row allows you to sort by that row's values. Just click the label. Hold shift while clicking to select multiple rows.
 
 ## Opening the comparison panel
 
