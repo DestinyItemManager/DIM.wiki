@@ -6,15 +6,10 @@ The Compare tool allows you to compare several items in a horizontal row. If you
 
 <img width="505" alt="Compare Menu Scale" src="https://github.com/user-attachments/assets/3539da3e-cecb-41f2-9115-5caa621a5731" />
 
-The Compare menu uses colored numbers to indicate how good or bad a stat is relative to all the other compared items' stats. Colors closer to the left (greener) are better, closer to the right (redder) are worse, while blue means "best."
-
-The item you opened Compare from is highlighted with a gold title.
-
-You can click the stat names in the left hand panel to sort your compared items by that stat.
-
-You can click the "Open in [[Organizer]]" button to open the same items in the Organizer, which has more columns and sorting options.
-
-Each row allows you to sort by that row's values. Just click the label. Hold shift while clicking to select multiple rows.
+* The Compare menu uses colored numbers to indicate how good or bad a stat is relative to all the other compared items' stats. Colors closer to the left (greener) are better, closer to the right (redder) are worse, while blue means "best."
+* The item you opened Compare from is highlighted with a gold title.
+* You can click the "Open in [[Organizer]]" button to open the same items in the Organizer, which has more columns and sorting options.
+* Each row allows you to sort by that row's values. Just click the label. Hold shift while clicking to select multiple rows.
 
 ## Opening the comparison panel
 
