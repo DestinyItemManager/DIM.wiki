@@ -4,7 +4,7 @@ The Compare tool allows you to compare several items in a horizontal row. If you
 
 <img width="1257" alt="Screen Shot 2022-06-10 at 7 14 20 PM" src="https://user-images.githubusercontent.com/313208/173168810-a9d98094-a04d-4ec8-8a2a-d724a05508fb.png">
 
-<img width="506" alt="Compare Menu Scale" src="https://github.com/user-attachments/assets/f761a314-b0dc-4184-b00e-e5b10f4e86b0" />
+<img width="505" alt="Compare Menu Scale" src="https://github.com/user-attachments/assets/3539da3e-cecb-41f2-9115-5caa621a5731" />
 
 The Compare menu uses a coloring gradient to compare stat values. Colors closer to the left are better while blue means "best."
 
