@@ -91,3 +91,5 @@ Note that you cannot combine Trash Lists and the wildcard item ID (-69420).
 If you want to share wish lists you must host them in GitHub. Create a *public* GitHub repository (or a public Gist) and put your wish lists in them. Then you can share the "raw" file link that people can use to load your wishlist:
 
 <img width="1542" alt="Screenshot 2025-05-31 at 5 25 06 PM" src="https://github.com/user-attachments/assets/36fd5c24-4ea7-45cb-8ed3-321611b77b15" />
+
+Remember that DIM will only load wish list updates once every 24 hours, so it'll take a while for changes to show up for folks.
