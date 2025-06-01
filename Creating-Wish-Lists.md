@@ -1,5 +1,3 @@
-# Community Curations (Wish Lists)
-
 If you've ever wanted to have DIM automatically look for specific drops (or share your list of ideal drops with other folks), this will let you do just that.
 
 To build a list of your own, go to [Little Light's Wishlist Manager](https://wishlists.littlelight.club/) - it lets you look for items and select the perks that you're looking for, and then export that as a DIM wish list file. Or, you can manually make the list.
@@ -76,7 +74,7 @@ If there are multiple perks for a given slot that you'd be happy to get, and fur
 
 Only weapons are supported by wish lists, and masterworks/shaders/ornaments are not supported.
 
-**Trash Lists**
+### Trash Lists
 
 For expert mode rolls, we've also added "trash lists", a way to say that particular items/perk combos are undesirable, and let DIM automatically find them for you. By way of example...
 
