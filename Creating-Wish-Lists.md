@@ -87,3 +87,9 @@ This would find an item with the manifest hash of 1234, put notes on it, but als
 You should also be able to mark some `Ten Paces` as wish list and others as trash list; put the specific wish list versions at the top of your file and the generic versions at the bottom; the first roll we come across that matches will be the one we apply.
 
 Note that you cannot combine Trash Lists and the wildcard item ID (-69420).
+
+# Hosting Your Wish Lists
+
+If you want to share wish lists you must host them in GitHub. Create a *public* GitHub repository (or a public Gist) and put your wish lists in them. Then you can share the "raw" file link that people can use to load your wishlist:
+
+<img width="1542" alt="Screenshot 2025-05-31 at 5 25 06 PM" src="https://github.com/user-attachments/assets/36fd5c24-4ea7-45cb-8ed3-321611b77b15" />
