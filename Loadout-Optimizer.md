@@ -39,6 +39,8 @@ You can also check or uncheck a stat. Unchecking a stat will exclude it from the
 
 <img src="https://github.com/user-attachments/assets/33b61d5f-8744-408e-a526-9d83a248b0a1" width="328"/>
 
+The white bars in the middle show the achievable stat ranges given your current constraints.
+
 ## Assume Masterwork
 
 You can choose to have Loadout Optimizer pretend that you have the stat bonus from masterworking (+2 in each stat for Armor 2.0, +5 in the three lowest stats for Armor 3.0) for all your items, to allow for fairly comparing them. Don't forget to actually masterwork the items you choose, or you won't get the stats that were shown. Selecting "Legendary" will assume legendary items are masterworked but not exotics. DIM will always assume you're willing to upgrade armor to at least energy level 9, since this does not cost Ascendant Shards.
