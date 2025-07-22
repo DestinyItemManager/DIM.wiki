@@ -61,7 +61,7 @@ You can enter any [[item search term|Item Search]] into the search bar in the he
 
 Some good example searches are `tag:favorite` to include only your favorite items, or `"vigil of heroes"` to build a loadout based on an armor set. `-is:inloadout` will exclude any armor that's already in another loadout.
 
-<img width="1320" height="356" alt="Screenshot 2025-07-22 at 10 50 40 AM" src="https://github.com/user-attachments/assets/08f0a698-4b6e-41c3-9a1b-168f3a0e6ddc" />
+![](https://github.com/user-attachments/assets/08f0a698-4b6e-41c3-9a1b-168f3a0e6ddc)
 
 ## Saving Loadouts
 
