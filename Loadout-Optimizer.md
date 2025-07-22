@@ -37,7 +37,7 @@ You can also rearrange the priority of stats by dragging and dropping the stats 
 
 You can also check or uncheck a stat. Unchecking a stat will exclude it from the total stat calculation entirely. This lets you find builds that maximize a subset of stats without being influenced at all by the stats you ignore.
 
-![](https://github.com/user-attachments/assets/33b61d5f-8744-408e-a526-9d83a248b0a1)
+<img src="https://github.com/user-attachments/assets/33b61d5f-8744-408e-a526-9d83a248b0a1" width="328"/>
 
 ## Assume Masterwork
 
@@ -47,7 +47,7 @@ You can choose to have Loadout Optimizer pretend that you have the stat bonus fr
 
 Great loadouts require a good choice of mods. By default, Loadout Optimizer ignores all the mods that are already on your items. You can choose the mods you want by clicking "Select Mods" and choosing the mods you want. When you choose a mod, that mod's stat bonuses are applied to the armor pieces it goes on, and armor is automatically filtered to match the mod slot and element that are required to slot that mod. If you save a loadout from Loadout Optimizer, these mods will be applied when you apply the loadout. See [[Mods in Loadouts]] for more information. Keep in mind that DIM stores mod information separate from armor, and will assign mods to armor only when you apply the loadout - make sure to include all the mods you want in your loadout so DIM knows how to assign them!
 
-![](https://github.com/user-attachments/assets/219d9f01-0bcd-4095-8de7-eded862e7f7c)
+<img src="https://github.com/user-attachments/assets/219d9f01-0bcd-4095-8de7-eded862e7f7c" width="328"/>
 
 Note that if you include "Font" mods, you will be given an option of whether to consider the font mods' effect on stats as part of your overall stat totals or not. In general it's best to assume that if you're adding font mods, it's because you want them to be active.
 
@@ -55,13 +55,13 @@ Note that if you include "Font" mods, you will be given an option of whether to 
 
 Great loadouts are typically built around an exotic armor piece. You can use "Select Exotic" to choose the exotic you want and let Optimizer determine which copy of that exotic will work best in your loadout if you multiple copies of the same exotic. There are also options to force no exotic, or require that every set contain an exotic.
 
-![](https://github.com/user-attachments/assets/7158dc7f-6cc0-4fae-8aa6-10b38bcc72e7)
+<img src="https://github.com/user-attachments/assets/7158dc7f-6cc0-4fae-8aa6-10b38bcc72e7" width="329"/>
 
 ## Subclass
 
 Optimizer also allows you to select Subclass configuration, which will be saved into the Loadout so that applying your Loadout equips and configures that Subclass. Any stat boosts or penalties from fragments are automatically included in Loadout Optimizer's stat calculations.
 
-![](https://github.com/user-attachments/assets/0666fe92-39c2-42b9-8afb-c862c8865568)
+<img src="https://github.com/user-attachments/assets/0666fe92-39c2-42b9-8afb-c862c8865568" width="327"/>
 
 ## Search
 
