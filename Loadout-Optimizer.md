@@ -1,4 +1,4 @@
-![newOptimizer](https://user-images.githubusercontent.com/29002828/285975402-943db2b7-fee5-4a6f-ad4c-a52defd42447.png)
+<img width="1266" height="990" alt="Screenshot 2025-07-22 at 10 52 20 AM" src="https://github.com/user-attachments/assets/37dbb514-f27a-48a1-8e26-7e88587894d1" />
 
 DIM's Loadout Optimizer (LO) is a power tool designed to help you pick out the perfect set of armor for a particular goal. It helps you maximize stats while taking into account the mods and perks you want to use. Loadout Optimizer can be used to optimize your loadout for specific mods, or to maximize specific stats, or both at once! **Loadout Optimizer is best used to create full builds that take into account armor stats, mods, subclass choices, and exotic.** 
 
@@ -60,6 +60,8 @@ Optimizer also allows you to select Subclass configuration, which will be saved 
 You can enter any [[item search term|Item Search]] into the search bar in the header and the possibilities will be limited to match your search. Helpfully, if no items in a slot would match the search (for example, there were no matching helmets for a search of `perk:"Light Reactor"`) then the filter doesn't apply to that slot at all.
 
 Some good example searches are `tag:favorite` to include only your favorite items, or `"vigil of heroes"` to build a loadout based on an armor set. `-is:inloadout` will exclude any armor that's already in another loadout.
+
+<img width="1320" height="356" alt="Screenshot 2025-07-22 at 10 50 40 AM" src="https://github.com/user-attachments/assets/08f0a698-4b6e-41c3-9a1b-168f3a0e6ddc" />
 
 ## Saving Loadouts
 
