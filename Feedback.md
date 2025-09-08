@@ -6,6 +6,8 @@ If you're having trouble with DIM or suspect there's an issue, see our [[Trouble
 
 If you're still having trouble or want to talk through a problem, join our [Discord][1], or [File an issue in our GitHub](https://github.com/DestinyItemManager/DIM/issues/new?assignees=&labels=Bug&projects=&template=bug_report.yml). It is very helpful if you can **screenshot the debug page (accessible from the About DIM page)** and include it in your report.
 
+It also helps to have the console logs from DIM to debug things. To get them, open the browser's devtools console (ctrl+shift+J on PC and cmd+option+J on Mac) and paste what you see in the "Console" tab.
+
 ## Have an idea?
 
 Have a great idea for DIM, or a suggestion for something that could be improved? First, check out our list of [[Frequently requested features|Frequently-Requested-Features]]. Then, head over to our [Discord][1] to workshop the idea a bit with other DIM users, or [file a feature request in our GitHub](https://github.com/DestinyItemManager/DIM/issues/new?assignees=&labels=Enhancement&projects=&template=feature_request.yml). Keep in mind that DIM is used by many people, and it's developed by a small team of volunteers - we have to balance the feature requests with what we're willing to build and maintain.
