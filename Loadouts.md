@@ -36,6 +36,8 @@ You can use in-game loadouts and DIM loadouts together! DIM will show in-game lo
 
 Go to the Loadouts page from the header or menu, and you'll see all your loadouts, as well as what your current loadout is. You can save your current loadout right away, or start from a blank loadout.
 
+If you notice high CPU usage while on the Loadouts page, see [[Why Loadout Optimizer is slow / uses a lot of CPU]].
+
 ## Loadout Drawer
 
 Loadouts by default will be specific to the character class you've opened the panel with. They also be generic to "any class" (useful for weapon-only or mod loadouts). 
