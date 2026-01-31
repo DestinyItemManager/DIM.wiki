@@ -2,7 +2,9 @@
 
 DIM's Loadout Optimizer (LO) is a power tool designed to help you pick out the perfect set of armor for a particular goal. It helps you maximize stats while taking into account the mods and perks you want to use. Loadout Optimizer can be used to optimize your loadout for specific mods, or to maximize specific stats, or both at once! **Loadout Optimizer is best used to create full builds that take into account armor stats, mods, subclass choices, and exotic.** 
 
-Our [[Loadout Analysis]] feature can also launch you directly into Loadout Optimizer from the [[Loadouts]] page - this will start with an existing loadout and let you choose new armor that better fits the goals of that loadout, then save the new version of that loadout. Or, start from a [[shared loadout|Share Loadouts]] from a friend or a site like
+Our [[Loadout Analysis]] feature can also launch you directly into Loadout Optimizer from the [[Loadouts]] page - this will start with an existing loadout and let you choose new armor that better fits the goals of that loadout, then save the new version of that loadout. Or, start from a [[shared loadout|Share Loadouts]] from a friend or linked from a YouTube video.
+
+See also [[Why Loadout Optimizer is slow / uses a lot of CPU]].
 
 ## Quick Start
 
