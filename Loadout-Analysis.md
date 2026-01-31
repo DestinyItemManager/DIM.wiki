@@ -8,7 +8,7 @@ Additionally, a summary of analysis results will be shown as filter pills you ca
 
 Loadout Analysis will take into account the [[Loadout Optimizer]] settings saved with the loadout, so it works best with Loadouts created in DIM's [[Loadout Optimizer]].
 
-If you notice high CPU usage while on the Loadouts page, see [[Why Loadout Optimizer is slow / uses a lot of CPU]].
+If you notice high CPU usage while on the Loadouts page, see [[Why Loadout Optimizer is slow or uses a lot of CPU]].
 
 ## Problems
 
