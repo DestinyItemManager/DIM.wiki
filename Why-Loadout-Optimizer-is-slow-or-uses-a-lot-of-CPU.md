@@ -1,4 +1,4 @@
-[[Loadout Optimizer]] works by building every single possible combination of armor from your vault, and then checking that combination to see if it meets your stat constraints and can fit your mods. This is inherently expensive as it can end up checking millions or *billions* of combinations. [[Loadout Analyzer]] does this same processing on the Loadouts for every one of your loadouts checking for better stats.
+[[Loadout Optimizer]] works by building every single possible combination of armor from your vault, and then checking that combination to see if it meets your stat constraints and can fit your mods. This is inherently expensive as it can end up checking millions or *billions* of combinations. [[Loadout Analysis|Loadout Analyzer]] does this same processing on the Loadouts for every one of your loadouts checking for better stats.
 
 Recent changes to armor in Destiny has exacerbated this problem:
 
