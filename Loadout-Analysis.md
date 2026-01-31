@@ -8,6 +8,8 @@ Additionally, a summary of analysis results will be shown as filter pills you ca
 
 Loadout Analysis will take into account the [[Loadout Optimizer]] settings saved with the loadout, so it works best with Loadouts created in DIM's [[Loadout Optimizer]].
 
+If you notice high CPU usage while on the Loadouts page, see [[Why Loadout Optimizer is slow / uses a lot of CPU]].
+
 ## Problems
 
 * **Missing Items**: Some of the items in this loadout can no longer be found. This can happen if you dismantled the item, if it's a shared loadout from someone else, or if you saved a set from Loadout Optimizer that needs armor sold by a vendor.
