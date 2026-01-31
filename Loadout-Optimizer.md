@@ -4,7 +4,7 @@ DIM's Loadout Optimizer (LO) is a power tool designed to help you pick out the p
 
 Our [[Loadout Analysis]] feature can also launch you directly into Loadout Optimizer from the [[Loadouts]] page - this will start with an existing loadout and let you choose new armor that better fits the goals of that loadout, then save the new version of that loadout. Or, start from a [[shared loadout|Share Loadouts]] from a friend or linked from a YouTube video.
 
-See also [[Why Loadout Optimizer is slow / uses a lot of CPU]].
+See also [[Why Loadout Optimizer is slow or uses a lot of CPU]].
 
 ## Quick Start
 
